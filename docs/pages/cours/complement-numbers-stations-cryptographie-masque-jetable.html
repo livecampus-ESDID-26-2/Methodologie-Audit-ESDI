@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Complément – Numbers Stations : renseignement et cryptographie à masque jetable — Méthodologie d&#x27;Audit</title>
+  <link rel="stylesheet" href="../../assets/doc.css" />
+  <link rel="stylesheet" href="../../assets/doc-web.css" />
+</head>
+<body class="qcm-doc web-doc">
+<div class="doc-wrap">
+<p class="web-back"><a href="../../index.html" target="_top">← Retour à la bibliothèque</a></p>
+
+<header class="doc-header">
+  <div class="doc-header__brand">
+    <img class="doc-header__logo" src="../../assets/images/logo-livecampus.png" alt="Livecampus" />
+    <div class="doc-header__meta">
+      <p class="school">Livecampus</p>
+      <p class="doc-title">Méthodologie d&#x27;Audit</p>
+      <p class="doc-sub">Complément – Numbers Stations : renseignement et cryptographie à masque jetable</p>
+    </div>
+  </div>
+</header>
+
+
+<h2>Complément – Numbers Stations : renseignement et cryptographie à masque jetable</h2>
+<h3>1. Qu&rsquo;est-ce qu&rsquo;une Numbers Station ?</h3>
+<p>Les stations de nombres sont des <strong>émetteurs radio</strong>, généralement en ondes courtes, qui diffusent des suites de chiffres, de lettres ou de mots, prononcés par une voix humaine ou synthétique.</p>
+<blockquote>
+<p><strong>Exemple fictif :</strong> 58421 – 98234 – 67192 – 20485 – 79123</p>
+</blockquote>
+<p>Historiquement associées aux <strong>services de renseignement</strong>, elles permettent notamment de transmettre des instructions à des agents à l&rsquo;étranger. Tout auditeur peut intercepter le signal, mais seul le destinataire disposant de la <strong>clé appropriée</strong> est censé pouvoir lire le message. La réception passive ne produit pas elle-même d&rsquo;émission radio permettant de localiser le destinataire.</p>
+<div class="question-break" aria-hidden="true"></div><h3>2. Le One-Time Pad (OTP)</h3>
+<p>Le <strong>masque jetable</strong>, ou chiffre de Vernam dans sa variante à clé aléatoire et à usage unique, est historiquement associé à ces stations. Le principe remonte aux travaux de <strong>Vernam en 1917</strong> ; <strong>Claude Shannon</strong> a formalisé la confidentialité parfaite en <strong>1949</strong>. Contrairement à AES ou RSA, la sécurité idéale de l&rsquo;OTP ne repose pas sur la difficulté d&rsquo;un calcul.</p>
+<div class="keep-together"><h4>Exemple de chiffrement décimal</h4>
+<table>
+<thead>
+<tr>
+<th>Étape</th>
+<th>Chiffres</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Message original</td>
+<td>4 2 7 1 5</td>
+</tr>
+<tr>
+<td>Clé secrète</td>
+<td>8 3 6 9 2</td>
+</tr>
+<tr>
+<td>Message chiffré</td>
+<td>2 5 3 0 7</td>
+</tr>
+</tbody>
+</table>
+<p>Chaque chiffre est additionné indépendamment, <strong>sans retenue</strong>. Par exemple, 4 + 8 = 12, soit 2 modulo 10. Le message diffusé est <strong>25307</strong>.</p>
+<ul>
+<li><strong>Chiffrement :</strong> Cᵢ = (Mᵢ + Kᵢ) mod 10</li>
+<li><strong>Déchiffrement :</strong> Mᵢ = (Cᵢ − Kᵢ) mod 10</li>
+</ul>
+</div><div class="question-break" aria-hidden="true"></div><h3>3. Exercice de chiffrement et déchiffrement</h3>
+<p>Pour retrouver le message, le destinataire <strong>soustrait</strong> chaque chiffre de la clé au chiffre reçu, modulo 10. Ainsi 2 − 8 = −6, soit 4 modulo 10. En appliquant cette opération à <strong>25307</strong> avec la clé <strong>83692</strong>, on retrouve <strong>42715</strong>.</p>
+<div class="question-break" aria-hidden="true"></div><div class="keep-together"><h3>4. Pourquoi la confidentialité peut être parfaite</h3>
+<p>À partir du seul message chiffré, <strong>toutes les suites de chiffres de même longueur restent possibles</strong> avec une clé uniforme, indépendante et secrète. Un attaquant peut tester toutes les clés, mais ne peut pas identifier le véritable message à partir du texte chiffré seul, même avec une puissance de calcul infinie.</p>
+<table>
+<thead>
+<tr>
+<th>Chiffré</th>
+<th>Clé possible</th>
+<th>Message original</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25307</td>
+<td>83692</td>
+<td>42715</td>
+</tr>
+<tr>
+<td>25307</td>
+<td>14296</td>
+<td>11111</td>
+</tr>
+<tr>
+<td>25307</td>
+<td>36418</td>
+<td>99999</td>
+</tr>
+<tr>
+<td>25307</td>
+<td>25307</td>
+<td>00000</td>
+</tr>
+<tr>
+<td>25307</td>
+<td>13062</td>
+<td>12345</td>
+</tr>
+</tbody>
+</table>
+<p>C&rsquo;est la <strong>sécurité informationnelle</strong>, par opposition à la <strong>sécurité calculatoire</strong>. Les informations externes, comme la longueur du message ou le contexte, peuvent néanmoins renseigner un adversaire.</p>
+</div><div class="question-break" aria-hidden="true"></div><h3>5. Les quatre conditions indispensables</h3>
+<ol>
+<li>La clé doit être <strong>véritablement aléatoire</strong>, uniforme et indépendante du message.</li>
+<li>La clé doit être <strong>au moins aussi longue</strong> que le message.</li>
+<li>Chaque portion de clé ne doit servir <strong>qu&rsquo;une seule fois</strong>.</li>
+<li>La clé doit rester <strong>absolument secrète</strong>.</li>
+</ol>
+<p>Si une condition n&rsquo;est pas respectée, la garantie de confidentialité parfaite disparaît. Une clé choisie manuellement pour un exercice ne présente pas nécessairement les garanties d&rsquo;un véritable masque jetable.</p>
+<div class="question-break" aria-hidden="true"></div><div class="keep-together"><h3>6. Comparaison avec les algorithmes modernes</h3>
+<table>
+<thead>
+<tr>
+<th>Caractéristique</th>
+<th>OTP</th>
+<th>AES-256</th>
+<th>RSA-4096</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type</td>
+<td>Symétrique</td>
+<td>Symétrique</td>
+<td>Asymétrique</td>
+</tr>
+<tr>
+<td>Taille de clé</td>
+<td>Taille du message</td>
+<td>256 bits</td>
+<td>4 096 bits</td>
+</tr>
+<tr>
+<td>Confidentialité parfaite</td>
+<td>Oui, sous conditions</td>
+<td>Non</td>
+<td>Non</td>
+</tr>
+<tr>
+<td>Réutilisation</td>
+<td>Interdite</td>
+<td>Sous conditions</td>
+<td>Possible</td>
+</tr>
+<tr>
+<td>Calcul quantique</td>
+<td>Aucun avantage contre un OTP idéal</td>
+<td>Résistance élevée</td>
+<td>Vulnérable à Shor</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>Très contraignante</td>
+<td>Clé secrète à partager</td>
+<td>Clé publique</td>
+</tr>
+<tr>
+<td>Déploiement massif</td>
+<td>Difficile</td>
+<td>Excellent</td>
+<td>Courant</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Important :</strong> l&rsquo;OTP ne garantit pas à lui seul l&rsquo;<strong>intégrité</strong> ni l&rsquo;<strong>authenticité</strong> du message. Il faut un mécanisme distinct pour détecter les modifications et authentifier l&rsquo;émetteur.</p>
+</blockquote>
+</div><div class="question-break" aria-hidden="true"></div><h3>7. Quelques stations célèbres</h3>
+<ul>
+<li><strong>The Lincolnshire Poacher :</strong> station historiquement attribuée aux services secrets britanniques. Elle était reconnaissable à une mélodie traditionnelle anglaise précédant la lecture des chiffres.</li>
+<li><strong>UVB-76 – The Buzzer :</strong> station russe émettant un bourdonnement répétitif, parfois interrompu par des messages vocaux. Sa fonction exacte demeure incertaine ; ce n&rsquo;est pas une station de nombres classique.</li>
+<li><strong>Atención :</strong> station cubaine dont l&rsquo;utilisation à des fins d&rsquo;espionnage a été documentée dans des procédures judiciaires américaines.</li>
+</ul>
+<div class="question-break" aria-hidden="true"></div><div class="keep-together"><h3>8. Pourquoi utiliser encore cette technologie ?</h3>
+<table>
+<thead>
+<tr>
+<th>Menace</th>
+<th>Protection apportée</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coupure d&rsquo;Internet</td>
+<td>Transmission indépendante du réseau Internet.</td>
+</tr>
+<tr>
+<td>Compromission d&rsquo;un serveur</td>
+<td>Aucun serveur nécessaire à la réception radio.</td>
+</tr>
+<tr>
+<td>Interception</td>
+<td>Confidentialité de l&rsquo;OTP correctement utilisé.</td>
+</tr>
+<tr>
+<td>Calcul quantique</td>
+<td>Aucun avantage pour casser un OTP idéal.</td>
+</tr>
+<tr>
+<td>Identification du destinataire</td>
+<td>Réception radio passive.</td>
+</tr>
+<tr>
+<td>Rupture technologique</td>
+<td>Faible dépendance aux infrastructures numériques étrangères.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Limites :</strong> brouillage radio, vol de clés, erreurs humaines, compromission des équipements ou des destinataires. La distribution et le stockage des clés sont particulièrement contraignants. Les algorithmes réellement utilisés par chaque station ne sont pas tous publiquement connus.</p>
+</div><div class="question-break" aria-hidden="true"></div><h3>9. Écouter et documenter les stations</h3>
+<ul>
+<li><strong>Priyom</strong> — <a href="https://priyom.org/">https://priyom.org/</a></li>
+<li><strong>The Conet Project</strong> — <a href="https://archive.org/details/ird059">https://archive.org/details/ird059</a></li>
+<li><strong>WebSDR</strong> — <a href="http://websdr.org/">http://websdr.org/</a></li>
+<li><strong>Numbers Stations Research and Information Center</strong> — <a href="https://www.numbers-stations.com/">https://www.numbers-stations.com/</a></li>
+</ul>
+<div class="question-break" aria-hidden="true"></div><h3>10. Le paradoxe technologique</h3>
+<p>Une radio, du papier, un crayon et une technique cryptographique vieille de plus d&rsquo;un siècle peuvent offrir une <strong>confidentialité mathématiquement parfaite</strong>. La difficulté majeure réside dans la <strong>gestion opérationnelle des clés</strong> et non dans la complexité de l&rsquo;algorithme.</p>
+<blockquote>
+<p><strong>À retenir :</strong> la complexité technologique n&rsquo;est pas nécessairement synonyme de sécurité. Un système simple, correctement conçu et rigoureusement utilisé, peut offrir des garanties supérieures à celles d&rsquo;un système extrêmement sophistiqué.</p>
+</blockquote>
+<footer class="doc-footer">
+  <span>Livecampus — Méthodologie d&#x27;Audit</span>
+  <span>Complément – Numbers Stations : renseignement et cryptographie à masque jetable</span>
+</footer>
+</div>
+</body>
+</html>

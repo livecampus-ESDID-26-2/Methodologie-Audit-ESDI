@@ -1,0 +1,43 @@
+{
+  "title": "Méthodologie d'Audit",
+  "generated": "2026-12-07",
+  "categories": [
+    {
+      "id": "cours",
+      "label": "Cours",
+      "items": [
+        {
+          "id": "chapitre-0-organisation-generale-du-cours",
+          "title": "Organisation générale du cours – Méthodologie d'Audit",
+          "path": "pages/cours/chapitre-0-organisation-generale-du-cours.html"
+        },
+        {
+          "id": "chapitre-1-introduction-et-preparation-d-un-audit-technique-de-securite",
+          "title": "Chapitre 1 – Introduction et préparation d'un audit technique de sécurité",
+          "path": "pages/cours/chapitre-1-introduction-et-preparation-d-un-audit-technique-de-securite.html"
+        },
+        {
+          "id": "complement-numbers-stations-cryptographie-masque-jetable",
+          "title": "Complément – Numbers Stations : renseignement et cryptographie à masque jetable",
+          "path": "pages/cours/complement-numbers-stations-cryptographie-masque-jetable.html"
+        }
+      ]
+    },
+    {
+      "id": "qcm",
+      "label": "Quiz",
+      "items": [
+        {
+          "id": "METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N1",
+          "title": "QUIZ N1",
+          "path": "pages/qcm/METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N1.html"
+        }
+      ]
+    },
+    {
+      "id": "mini-cas",
+      "label": "Mini-cas",
+      "items": []
+    }
+  ]
+}

@@ -90,7 +90,7 @@ Dans le contexte d'une ESN en forte croissance exposant des applications métier
 
 ### 2. Détermination et justification du type d'audit le plus adapté
 
-Le cours distingue trois grandes catégories d'audits techniques : l'**audit interne**, l'**audit externe** et l'**audit de conformité**. Ces approches ne sont pas exclusives : elles peuvent se compléter selon le contexte et la maturité de l'organisation.
+On distingue trois grandes catégories d'audits techniques : l'**audit interne**, l'**audit externe** et l'**audit de conformité**. Ces approches ne sont pas exclusives : elles peuvent se compléter selon le contexte et la maturité de l'organisation.
 
 #### Analyse comparative des types d'audits
 
@@ -150,7 +150,7 @@ Le choix méthodologique conditionne directement la profondeur des constats, le 
 
 #### Méthodes complémentaires intégrées
 
-En appui de ce socle, quatre techniques du chapitre 1 sont mobilisées de manière cohérente :
+En appui de ce socle, quatre techniques complémentaires sont mobilisées de manière cohérente :
 
 1. **Tests d'intrusion applicatifs ciblés** (référentiel OWASP) en boîte grise sur les applications métiers et leurs API.
 2. **Revue de configuration** des serveurs web, bases de données, pare-feu et WAF en boîte blanche ciblée.
@@ -163,7 +163,7 @@ En appui de ce socle, quatre techniques du chapitre 1 sont mobilisées de maniè
 
 #### Grandes lignes de la planification
 
-L'audit suit la démarche séquentielle en **5 étapes** présentée dans le cours, étalée à titre indicatif sur **7 semaines** (durée à ajuster selon le nombre exact d'applications retenues lors du cadrage) :
+L'audit suit la démarche séquentielle en **5 étapes** présentée dans le schéma ci-dessous, étalée à titre indicatif sur **7 semaines** (durée à ajuster selon le nombre exact d'applications retenues lors du cadrage) :
 
 ![Planification indicative de l'audit](images/schema-mini-cas-1-planning.png)
 *Schéma 4 — Calendrier indicatif en 7 semaines, jalons de validation et articulation des phases techniques.*

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x820" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .gantt {
+    display: grid; grid-template-columns: 330px repeat(7, 1fr);
+    border: 2px solid var(--light); border-radius: 16px; overflow: hidden;
+  }
+  .gantt > div { padding: 11px 12px; font-size: 16px; border-bottom: 1px solid #e5edf4; }
+  .head { background: var(--navy); color: #fff; font-weight: 700; text-align: center; }
+  .head.label { text-align: left; }
+  .phase { font-weight: 600; color: var(--navy); background: #fff; }
+  .phase small { display: block; font-weight: 400; color: var(--muted); font-size: 13.5px; }
+  .cell { background: #fff; position: relative; }
+  .cell.alt { background: #fafcfe; }
+  .bar {
+    position: absolute; top: 14px; bottom: 14px; left: 4px; right: 4px; border-radius: 8px;
+  }
+  .p1 { background: var(--navy); }
+  .p2 { background: var(--navy-2); }
+  .p3 { background: var(--accent); }
+  .p4 { background: #7cc3ec; }
+  .p5 { background: #5b6b7c; }
+  .ms {
+    position: absolute; top: 50%; left: 50%; width: 22px; height: 22px;
+    background: #f59e0b; transform: translate(-50%, -50%) rotate(45deg); border-radius: 3px;
+  }
+  .legend { display: flex; gap: 28px; margin-top: 18px; font-size: 16px; color: var(--muted); }
+  .legend span { display: inline-flex; align-items: center; gap: 8px; }
+  .legend i { width: 16px; height: 16px; display: inline-block; background: #f59e0b; transform: rotate(45deg); border-radius: 2px; }
+</style>
+</head>
+<body>
+  <p class="title">Planification indicative de l'audit (7 semaines)</p>
+  <p class="subtitle">Calendrier à ajuster lors du cadrage selon la taille réelle du périmètre</p>
+  <div class="gantt" id="g"></div>
+  <div class="legend">
+    <span><i></i> Jalon de validation / communication</span>
+    <span>Tests intrusifs : préproduction ou plages horaires validées (ex. 20 h – 6 h)</span>
+  </div>
+<script>
+  const weeks = ["S1", "S2", "S3", "S4", "S5", "S6", "S7"];
+  const rows = [
+    ["Cadrage & convention d'audit", "objectifs, périmètre, autorisations", "p1", 1, 2, []],
+    ["Réunion de lancement", "direction, DSI, équipes, auditeurs", "", 0, 0, [2]],
+    ["Collecte d'informations", "architecture, flux, comptes de test", "p2", 2, 3, []],
+    ["Reconnaissance boîte noire", "surface exposée sur Internet", "p3", 3, 3, []],
+    ["Tests applicatifs boîte grise", "OWASP, cloisonnement clients", "p3", 3, 5, []],
+    ["Revue boîte blanche ciblée", "configurations, code sensible, logs", "p4", 4, 5, []],
+    ["Points d'avancement hebdo", "+ alerte immédiate si faille critique", "", 0, 0, [3, 4, 5]],
+    ["Analyse des résultats & rapport", "qualification, priorisation", "p5", 6, 7, []],
+    ["Restitutions", "technique puis direction", "", 0, 0, [7]],
+  ];
+  const g = document.getElementById("g");
+  const add = (cls, html) => { const d = document.createElement("div"); d.className = cls; d.innerHTML = html; g.appendChild(d); };
+  add("head label", "Phase");
+  weeks.forEach(w => add("head", w));
+  rows.forEach(([name, sub, color, from, to, ms]) => {
+    add("phase", `${name}<small>${sub}</small>`);
+    weeks.forEach((_, i) => {
+      const n = i + 1;
+      let inner = "";
+      if (color && n >= from && n <= to) inner = `<div class="bar ${color}"></div>`;
+      if (ms.includes(n)) inner = `<div class="ms"></div>`;
+      add("cell" + (i % 2 ? " alt" : ""), inner);
+    });
+  });
+</script>
+</body>
+</html>

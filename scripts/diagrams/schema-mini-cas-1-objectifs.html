@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x760" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .grid { display: grid; grid-template-columns: 1fr 300px 1fr; gap: 26px; align-items: center; }
+  .core {
+    background: var(--navy); color: #fff; border-radius: 50%;
+    width: 300px; height: 300px; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center; padding: 30px;
+    box-shadow: 0 0 0 14px var(--light);
+  }
+  .core b { font-size: 26px; line-height: 1.2; }
+  .core span { font-size: 16px; color: #9fd6f5; margin-top: 10px; }
+  .tech h3 { color: var(--navy-2); }
+  .orga li::before { background: var(--navy-2); }
+</style>
+</head>
+<body>
+  <p class="title">Objectifs de l'audit et enjeux associés</p>
+  <p class="subtitle">ESN de taille moyenne · applications web métiers exposées sur Internet · données clients sensibles</p>
+  <div class="grid">
+    <div class="card tech">
+      <h3>Enjeux techniques</h3>
+      <ul>
+        <li>Identifier les vulnérabilités exploitables depuis Internet</li>
+        <li>Mesurer l'exploitabilité réelle (pas seulement une liste de scans)</li>
+        <li>Vérifier le cloisonnement entre clients et entre environnements</li>
+        <li>Évaluer authentification, sessions et protection des données</li>
+        <li>Contrôler configurations, correctifs et traçabilité</li>
+      </ul>
+    </div>
+    <div class="core">
+      <b>Niveau réel de protection du SI</b>
+      <span>Vision objective, factuelle et priorisée</span>
+    </div>
+    <div class="card orga">
+      <h3>Enjeux organisationnels</h3>
+      <ul>
+        <li>Rassurer la direction et les clients professionnels</li>
+        <li>Sécuriser une croissance rapide (dette de sécurité)</li>
+        <li>Poser une première démarche d'audit formalisée et reproductible</li>
+        <li>Monter en compétence l'équipe informatique interne</li>
+        <li>Anticiper RGPD, ISO 27001 et exigences clients / NIS2</li>
+      </ul>
+    </div>
+  </div>
+  <div class="banner">Résultat attendu : <strong>constats exploitables</strong> · <strong>risques priorisés</strong> · <strong>plan d'action aligné ANSSI / ISO 27001</strong></div>
+</body>
+</html>

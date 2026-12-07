@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x860" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .grid {
+    display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: auto auto auto;
+    gap: 20px; align-items: stretch;
+  }
+  .hub {
+    grid-column: 2; grid-row: 2; background: var(--navy); color: #fff; border-radius: 18px;
+    padding: 22px; text-align: center; display: flex; flex-direction: column; justify-content: center;
+    box-shadow: 0 0 0 10px var(--light);
+  }
+  .hub b { font-size: 23px; }
+  .hub p { font-size: 15.5px; color: #cfe7f7; margin-top: 10px; line-height: 1.4; }
+  .who { font-size: 13.5px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; }
+  .card h3 { margin-bottom: 6px; font-size: 20px; }
+  .card p { font-size: 15.5px; line-height: 1.4; }
+  .card .ch { margin-top: 8px; font-size: 14.5px; color: var(--navy-2); font-weight: 600; }
+  .a { grid-column: 1; grid-row: 1; }
+  .b { grid-column: 2; grid-row: 1; }
+  .c { grid-column: 3; grid-row: 1; }
+  .d { grid-column: 1; grid-row: 2; }
+  .e { grid-column: 3; grid-row: 2; }
+  .f { grid-column: 1 / span 3; grid-row: 3; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; background: none; border: none; padding: 0; }
+  .step { background: #eef7fd; border: 2px solid #b9dcf2; border-radius: 14px; padding: 14px 18px; }
+  .step b { color: var(--navy); font-size: 17px; }
+  .step p { font-size: 15px; margin-top: 4px; }
+</style>
+</head>
+<body>
+  <p class="title">Parties prenantes et dispositif de communication</p>
+  <p class="subtitle">Un message adapté à chaque public, un canal unique pour les urgences</p>
+  <div class="grid">
+    <div class="card a"><p class="who">Commanditaire</p><h3>Direction générale</h3><p>Valide objectifs, budget, périmètre et acceptation des risques.</p><p class="ch">Kick-off · restitution exécutive</p></div>
+    <div class="card b"><p class="who">Point focal client</p><h3>DSI / référent sécurité</h3><p>Pilote côté entreprise, fournit les accès, arbitre les incidents.</p><p class="ch">Points hebdo · canal d'urgence</p></div>
+    <div class="card c"><p class="who">Opérationnels</p><h3>Équipes IT & développement</h3><p>Fournissent la documentation, surveillent la production pendant les tests.</p><p class="ch">Kick-off · restitution technique</p></div>
+    <div class="card d"><p class="who">Prestataire</p><h3>Équipe d'audit externe</h3><p>Chef de mission + auditeurs, tenus par la convention et la confidentialité.</p><p class="ch">Rapport d'avancement · rapport final</p></div>
+    <div class="hub"><b>Comité de pilotage de l'audit</b><p>Convention signée · périmètre validé · contacts d'urgence · règles d'arrêt des tests</p></div>
+    <div class="card e"><p class="who">Tiers</p><h3>Hébergeur / fournisseurs</h3><p>Informés et autorisation écrite obtenue pour tester les ressources hébergées.</p><p class="ch">Notification préalable</p></div>
+    <div class="card f">
+      <div class="step"><b>① Avant : réunion de lancement</b><p>Objectifs, périmètre, méthodes, calendrier, rôles et contacts.</p></div>
+      <div class="step"><b>② Pendant : suivi régulier</b><p>Point hebdomadaire + alerte immédiate en cas de faille critique.</p></div>
+      <div class="step"><b>③ Après : restitutions</b><p>Restitution technique détaillée puis synthèse pour la direction.</p></div>
+    </div>
+  </div>
+</body>
+</html>

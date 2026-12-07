@@ -1,0 +1,49 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --navy: #0f2744;
+  --navy-2: #1e3a5f;
+  --accent: #3ba4e0;
+  --light: #d5e3ef;
+  --bg: #f5f8fb;
+  --text: #334155;
+  --muted: #5b6b7c;
+  --ok: #15803d;
+  --ok-bg: #e8f6ed;
+  --ko: #b91c1c;
+  --ko-bg: #fdecec;
+  --warn: #b45309;
+  --warn-bg: #fdf3e2;
+}
+html, body {
+  background: #ffffff;
+  font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--text);
+}
+body { padding: 36px; }
+.title {
+  font-size: 30px; font-weight: 700; color: var(--navy);
+  margin-bottom: 6px;
+}
+.subtitle { font-size: 18px; color: var(--muted); margin-bottom: 26px; }
+.card {
+  background: var(--bg); border: 2px solid var(--light); border-radius: 16px;
+  padding: 20px 22px;
+}
+.card h3 { font-size: 21px; color: var(--navy); margin-bottom: 12px; }
+.card ul { list-style: none; }
+.card li {
+  font-size: 17px; line-height: 1.4; padding: 6px 0 6px 26px; position: relative;
+}
+.card li::before {
+  content: ""; position: absolute; left: 4px; top: 14px;
+  width: 10px; height: 10px; border-radius: 50%; background: var(--accent);
+}
+.tag {
+  display: inline-block; font-size: 14px; font-weight: 700; letter-spacing: .04em;
+  padding: 4px 10px; border-radius: 999px; text-transform: uppercase;
+}
+.banner {
+  margin-top: 22px; background: var(--navy); color: #fff; border-radius: 14px;
+  padding: 16px 22px; font-size: 18px; text-align: center;
+}
+.banner strong { color: #9fd6f5; }

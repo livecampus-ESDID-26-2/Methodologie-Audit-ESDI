@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x780" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .scale {
+    display: flex; justify-content: space-between; font-size: 15px; color: var(--muted);
+    margin-bottom: 8px; padding: 0 6px;
+  }
+  .bar {
+    height: 12px; border-radius: 999px; margin-bottom: 22px;
+    background: linear-gradient(90deg, #1a2332, #5b6b7c 50%, #e2e8f0);
+  }
+  .grid { display: grid; grid-template-columns: 1fr 1.2fr 1fr; gap: 22px; align-items: stretch; }
+  .card { position: relative; }
+  .card .tag { position: absolute; top: -14px; right: 18px; }
+  .noire { border-top: 10px solid #1a2332; }
+  .grise { border-top: 10px solid #5b6b7c; border-color: var(--accent); border-width: 3px; border-top-width: 10px; background: #eef7fd; }
+  .blanche { border-top: 10px solid #cbd5e1; }
+  .role { font-size: 16px; color: var(--muted); margin: -4px 0 10px; font-style: italic; }
+  .t-comp { background: var(--light); color: var(--navy); }
+  .t-main { background: var(--accent); color: #fff; }
+  .card li { font-size: 16px; }
+</style>
+</head>
+<body>
+  <p class="title">Méthodes d'audit retenues : une approche combinée</p>
+  <p class="subtitle">Le niveau de connaissance transmis à l'auditeur est adapté à chaque objectif</p>
+  <div class="scale"><span>Aucune information</span><span>Connaissance partielle</span><span>Connaissance complète</span></div>
+  <div class="bar"></div>
+  <div class="grid">
+    <div class="card noire">
+      <span class="tag t-comp">Complément</span>
+      <h3>Boîte noire</h3>
+      <p class="role">Point de vue d'un attaquant externe</p>
+      <ul>
+        <li>Reconnaissance passive (DNS, certificats, fuites publiques)</li>
+        <li>Cartographie de la surface exposée</li>
+        <li>Scan de ports et de services</li>
+        <li>Sert à détecter les actifs « oubliés »</li>
+      </ul>
+    </div>
+    <div class="card grise">
+      <span class="tag t-main">Méthode principale</span>
+      <h3>Boîte grise</h3>
+      <p class="role">Point de vue d'un client authentifié malveillant</p>
+      <ul>
+        <li>Comptes de test fournis pour chaque profil (client, admin client, support)</li>
+        <li>Tests d'intrusion applicatifs (référentiel OWASP)</li>
+        <li>Contrôle du cloisonnement entre clients</li>
+        <li>Élévation de privilèges et logique métier</li>
+        <li>Meilleur rapport couverture / temps / budget</li>
+      </ul>
+    </div>
+    <div class="card blanche">
+      <span class="tag t-comp">Ciblée</span>
+      <h3>Boîte blanche</h3>
+      <p class="role">Point de vue de l'administrateur</p>
+      <ul>
+        <li>Revue de configuration (serveurs, WAF, bases)</li>
+        <li>Revue de code ciblée sur les fonctions sensibles</li>
+        <li>Analyse des journaux et de la traçabilité</li>
+        <li>Mesure de l'application des correctifs</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

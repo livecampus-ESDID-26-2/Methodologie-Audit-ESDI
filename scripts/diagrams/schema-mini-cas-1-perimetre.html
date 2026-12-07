@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x800" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .grid { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 22px; }
+  .in { background: var(--ok-bg); border-color: #a7d9b8; }
+  .in h3 { color: var(--ok); }
+  .in li::before { background: var(--ok); }
+  .cond { background: var(--warn-bg); border-color: #f1cf96; }
+  .cond h3 { color: var(--warn); }
+  .cond li::before { background: var(--warn); }
+  .out { background: var(--ko-bg); border-color: #f2b8b8; }
+  .out h3 { color: var(--ko); }
+  .out li::before { background: var(--ko); }
+  .card li { font-size: 16.5px; }
+</style>
+</head>
+<body>
+  <p class="title">Périmètre proposé</p>
+  <p class="subtitle">Centré sur la surface exposée et les données sensibles — validé formellement avant tout test</p>
+  <div class="grid">
+    <div class="card in">
+      <h3>✔ Inclus</h3>
+      <ul>
+        <li>Applications web métiers exposées sur Internet (production)</li>
+        <li>API et services web associés</li>
+        <li>Authentification, gestion des comptes et des sessions</li>
+        <li>Plages IP et noms de domaine publics de l'entreprise</li>
+        <li>Serveurs web / applicatifs et bases de données support</li>
+        <li>Équipements de filtrage en frontal (pare-feu, WAF, reverse proxy)</li>
+        <li>Journalisation et traçabilité des accès aux données</li>
+      </ul>
+    </div>
+    <div class="card cond">
+      <h3>⚠ Sous conditions</h3>
+      <ul>
+        <li>Environnement de préproduction (miroir de la production) pour les tests intrusifs</li>
+        <li>Annuaire / Active Directory : uniquement les comptes utilisés par les applications</li>
+        <li>Ressources cloud hébergeant les applications : avec l'accord de l'hébergeur</li>
+      </ul>
+    </div>
+    <div class="card out">
+      <h3>✘ Exclus</h3>
+      <ul>
+        <li>Systèmes des clients et des partenaires</li>
+        <li>Infrastructure mutualisée de l'hébergeur (hors locataire)</li>
+        <li>Ingénierie sociale et phishing</li>
+        <li>Tests de déni de service</li>
+        <li>Postes de travail et SI bureautique</li>
+        <li>Sécurité physique des locaux</li>
+      </ul>
+    </div>
+  </div>
+  <div class="banner">Exclusions ≠ abandon : elles sont <strong>tracées</strong> et proposées pour un <strong>audit ultérieur</strong> (phase 2)</div>
+</body>
+</html>

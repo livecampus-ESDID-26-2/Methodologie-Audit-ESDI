@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chapitre 2 – Exécution de l&#x27;audit technique — Méthodologie d&#x27;Audit</title>
+  <link rel="stylesheet" href="../../assets/doc.css" />
+  <link rel="stylesheet" href="../../assets/doc-web.css" />
+</head>
+<body class="qcm-doc web-doc">
+<div class="doc-wrap">
+<p class="web-back"><a href="../../index.html" target="_top">← Retour à la bibliothèque</a></p>
+
+<header class="doc-header">
+  <div class="doc-header__brand">
+    <img class="doc-header__logo" src="../../assets/images/logo-livecampus.png" alt="Livecampus" />
+    <div class="doc-header__meta">
+      <p class="school">Livecampus</p>
+      <p class="doc-title">Méthodologie d&#x27;Audit</p>
+      <p class="doc-sub">Chapitre 2 – Exécution de l&#x27;audit technique</p>
+    </div>
+  </div>
+</header>
+
+
+<h2>Chapitre 2 – Exécution de l&rsquo;audit technique</h2>
+<h3>Objectifs</h3>
+<ul>
+<li>Comprendre les enjeux et les objectifs de la phase d&rsquo;exécution d&rsquo;un audit technique de sécurité.</li>
+<li>Maîtriser les méthodes de collecte d&rsquo;informations nécessaires à l&rsquo;audit.</li>
+<li>Distinguer les techniques de reconnaissance passives et actives.</li>
+<li>Savoir cartographier un réseau et des systèmes d&rsquo;information.</li>
+<li>Comprendre les principes d&rsquo;analyse des vulnérabilités.</li>
+<li>Appréhender les tests d&rsquo;exploitation des vulnérabilités et leurs limites.</li>
+<li>Structurer et formaliser la documentation des constatations techniques.</li>
+</ul>
+<h3>En résumé</h3>
+<p>La phase d&rsquo;exécution constitue le <strong>cœur opérationnel</strong> de l&rsquo;audit technique de sécurité. Elle regroupe l&rsquo;ensemble des actions permettant de collecter des informations, d&rsquo;analyser les systèmes, d&rsquo;identifier les vulnérabilités et d&rsquo;en évaluer l&rsquo;exploitabilité.</p>
+<p>Les résultats produits lors de l&rsquo;exécution conditionnent directement la qualité de l&rsquo;analyse des risques et la pertinence des recommandations formulées à l&rsquo;issue de l&rsquo;audit.</p>
+<h3>A – Collecte des informations</h3>
+<p>La collecte des informations constitue le <strong>point de départ opérationnel</strong> de l&rsquo;exécution de l&rsquo;audit technique.</p>
+<p>Les sources d&rsquo;information peuvent être multiples :</p>
+<ul>
+<li>Documentation technique existante (architectures, schémas, procédures).</li>
+<li>Entretiens avec les équipes techniques et responsables des systèmes.</li>
+<li>Analyse des configurations des systèmes, applications et équipements réseau.</li>
+<li>Observation directe des services exposés et des comportements des systèmes.</li>
+</ul>
+<p>La collecte doit être <strong>rigoureuse, structurée et strictement conforme au périmètre défini</strong>.</p>
+<h3>B – Techniques de reconnaissance : passives et actives</h3>
+<div class="keep-together"><h4>Reconnaissance passive</h4>
+<p>La reconnaissance passive consiste à collecter des informations <strong>sans interaction directe</strong> avec les systèmes ciblés. Elle repose sur l&rsquo;analyse de données accessibles publiquement ou indirectement.</p>
+<p>Ses caractéristiques principales sont :</p>
+<ul>
+<li>Absence d&rsquo;impact sur les systèmes audités.</li>
+<li>Faible risque de détection.</li>
+<li>Vision globale mais parfois partielle de l&rsquo;environnement.</li>
+</ul>
+</div><div class="keep-together"><h4>Reconnaissance active</h4>
+<p>La reconnaissance active implique des <strong>interactions directes</strong> avec les systèmes, telles que des requêtes réseau ou des interrogations de services.</p>
+<p>Elle permet :</p>
+<ul>
+<li>D&rsquo;identifier précisément les services exposés.</li>
+<li>De détecter des versions logicielles et configurations.</li>
+<li>D&rsquo;affiner la compréhension technique de l&rsquo;environnement.</li>
+</ul>
+<p>Ces deux approches sont <strong>complémentaires</strong> et doivent être utilisées de manière <strong>maîtrisée, documentée et autorisée</strong>.</p>
+</div><h3>C – Cartographie du réseau et des systèmes</h3>
+<p>La cartographie vise à représenter de manière <strong>structurée et intelligible</strong> l&rsquo;architecture du système d&rsquo;information audité. Elle constitue un support fondamental pour l&rsquo;analyse des vulnérabilités.</p>
+<p>Elle permet d&rsquo;identifier clairement :</p>
+<ul>
+<li>Les équipements réseau (routeurs, pare-feu, commutateurs).</li>
+<li>Les serveurs et services hébergés.</li>
+<li>Les relations entre les composants.</li>
+<li>Les flux de données internes et externes.</li>
+<li>Les points d&rsquo;exposition vers l&rsquo;extérieur.</li>
+</ul>
+<p>Elle sert également de <strong>support de communication et de justification</strong> des constats dans le rapport final.</p>
+<h3>D – Analyse des vulnérabilités</h3>
+<p>Les vulnérabilités peuvent concerner :</p>
+<ul>
+<li>Des erreurs ou insuffisances de configuration.</li>
+<li>Des logiciels obsolètes ou non corrigés.</li>
+<li>Des mécanismes d&rsquo;authentification faibles.</li>
+<li>Des contrôles d&rsquo;accès mal implémentés.</li>
+<li>Des failles applicatives connues ou spécifiques.</li>
+</ul>
+<p>L&rsquo;objectif est de <strong>distinguer les vulnérabilités théoriques des risques réels</strong>.</p>
+<h3>E – Tests d&rsquo;exploitation des vulnérabilités</h3>
+<p>Ces tests ont pour objectifs :</p>
+<ul>
+<li>Confirmer l&rsquo;exploitabilité d&rsquo;une vulnérabilité.</li>
+<li>Mesurer l&rsquo;impact potentiel sur la confidentialité, l&rsquo;intégrité et la disponibilité.</li>
+<li>Hiérarchiser les vulnérabilités selon leur gravité réelle.</li>
+</ul>
+<p>Les tests d&rsquo;exploitation doivent être <strong>strictement encadrés</strong> :</p>
+<ul>
+<li>Respect du périmètre autorisé.</li>
+<li>Absence de dégradation des systèmes.</li>
+<li>Interdiction de toute compromission durable.</li>
+</ul>
+<p>Ils ne visent pas à démontrer une intrusion complète, mais à <strong>évaluer le niveau de risque associé</strong>.</p>
+<h3>F – Documentation des constatations</h3>
+<p>Chaque constatation doit être :</p>
+<ul>
+<li>Claire, précise et factuelle.</li>
+<li>Appuyée par des preuves techniques.</li>
+<li>Localisée dans le périmètre audité.</li>
+<li>Associée à un niveau de gravité.</li>
+</ul>
+<p>Une documentation de qualité permet :</p>
+<ul>
+<li>Une compréhension claire des problèmes identifiés.</li>
+<li>Une traçabilité des analyses réalisées.</li>
+<li>Une exploitation efficace par les équipes techniques.</li>
+</ul>
+<p>Elle garantit également la <strong>crédibilité de l&rsquo;audit</strong> et la <strong>valeur opérationnelle des recommandations</strong> qui en découleront.</p>
+<h3>En conclusion</h3>
+<p>La phase d&rsquo;exécution de l&rsquo;audit technique transforme les orientations définies lors de la préparation en analyses concrètes et mesurables.</p>
+<p>Elle requiert une approche méthodique, un strict respect du périmètre et une expertise technique solide.</p>
+<p>La qualité des résultats produits dépend directement de la rigueur appliquée à chaque étape, depuis la collecte des informations jusqu&rsquo;à la documentation des constatations, conditionnant ainsi la valeur globale de l&rsquo;audit.</p>
+<footer class="doc-footer">
+  <span>Livecampus — Méthodologie d&#x27;Audit</span>
+  <span>Chapitre 2 – Exécution de l&#x27;audit technique</span>
+</footer>
+</div>
+</body>
+</html>

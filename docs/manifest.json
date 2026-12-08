@@ -1,6 +1,6 @@
 {
   "title": "Méthodologie d'Audit",
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "categories": [
     {
       "id": "cours",
@@ -17,6 +17,16 @@
           "path": "pages/cours/chapitre-1-introduction-et-preparation-d-un-audit-technique-de-securite.html"
         },
         {
+          "id": "chapitre-2-execution-de-l-audit-technique",
+          "title": "Chapitre 2 – Exécution de l'audit technique",
+          "path": "pages/cours/chapitre-2-execution-de-l-audit-technique.html"
+        },
+        {
+          "id": "chapitre-3-analyse-des-resultats-et-recommandations",
+          "title": "Chapitre 3 – Analyse des résultats et recommandations",
+          "path": "pages/cours/chapitre-3-analyse-des-resultats-et-recommandations.html"
+        },
+        {
           "id": "complement-numbers-stations-cryptographie-masque-jetable",
           "title": "Complément – Numbers Stations : renseignement et cryptographie à masque jetable",
           "path": "pages/cours/complement-numbers-stations-cryptographie-masque-jetable.html"
@@ -31,6 +41,11 @@
           "id": "METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N1",
           "title": "QUIZ N1",
           "path": "pages/qcm/METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N1.html"
+        },
+        {
+          "id": "METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N2",
+          "title": "QUIZ N2",
+          "path": "pages/qcm/METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N2.html"
         }
       ]
     },
@@ -42,6 +57,11 @@
           "id": "METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_1_G1",
           "title": "MINI CAS 1",
           "path": "pages/mini-cas/METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_1_G1.html"
+        },
+        {
+          "id": "METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_2_G1",
+          "title": "MINI CAS 2",
+          "path": "pages/mini-cas/METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_2_G1.html"
         }
       ]
     }

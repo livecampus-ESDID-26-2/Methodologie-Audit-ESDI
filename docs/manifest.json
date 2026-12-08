@@ -46,6 +46,11 @@
           "id": "METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N2",
           "title": "QUIZ N2",
           "path": "pages/qcm/METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N2.html"
+        },
+        {
+          "id": "METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N3",
+          "title": "QUIZ N3",
+          "path": "pages/qcm/METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N3.html"
         }
       ]
     },
@@ -62,6 +67,11 @@
           "id": "METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_2_G1",
           "title": "MINI CAS 2",
           "path": "pages/mini-cas/METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_2_G1.html"
+        },
+        {
+          "id": "METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_3_G1",
+          "title": "MINI CAS 3",
+          "path": "pages/mini-cas/METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_3_G1.html"
         }
       ]
     }

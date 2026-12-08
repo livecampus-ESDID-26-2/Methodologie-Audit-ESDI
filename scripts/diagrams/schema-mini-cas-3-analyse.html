@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x760" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .flow { display: grid; grid-template-columns: 1fr 44px 1fr 44px 1fr; align-items: stretch; gap: 10px; }
+  .arrow { display: flex; align-items: center; justify-content: center; font-size: 34px; color: var(--accent); font-weight: 700; }
+  .step-num { display: inline-block; background: var(--navy); color: #fff; font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; letter-spacing: .04em; }
+  .crit { background: var(--ko-bg); border-color: #f2b8b8; margin-top: 18px; }
+  .crit h3 { color: var(--ko); font-size: 19px; }
+  .crit li::before { background: var(--ko); }
+  .minor { background: var(--ok-bg); border-color: #a7d9b8; margin-top: 18px; }
+  .minor h3 { color: var(--ok); font-size: 19px; }
+  .minor li::before { background: var(--ok); }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .card li { font-size: 15.5px; padding: 4px 0 4px 24px; }
+  .card li::before { top: 12px; width: 8px; height: 8px; }
+</style>
+</head>
+<body>
+  <p class="title">Démarche d'analyse des résultats d'audit</p>
+  <p class="subtitle">Passer d'une liste de constats techniques hétérogènes à une qualification métier exploitable</p>
+  <div class="flow">
+    <div class="card">
+      <span class="step-num">ÉTAPE 1 · CONSTATS BRUTS</span>
+      <h3>Recoupement & dédoublonnage</h3>
+      <ul>
+        <li>Failles de configuration</li>
+        <li>Services exposés inutilement</li>
+        <li>Composants logiciels obsolètes</li>
+        <li>Contrôles d'accès insuffisants</li>
+        <li>Pratiques inégales selon les équipes</li>
+      </ul>
+    </div>
+    <div class="arrow">→</div>
+    <div class="card">
+      <span class="step-num">ÉTAPE 2 · CONTEXTUALISATION</span>
+      <h3>Qualification technique & métier</h3>
+      <ul>
+        <li>Élimination des faux positifs</li>
+        <li>Vérification de l'exploitabilité réelle</li>
+        <li>Mise en évidence des chaînes d'attaque</li>
+        <li>Recherche des causes profondes</li>
+        <li>Sensibilité des données (clients, finances)</li>
+      </ul>
+    </div>
+    <div class="arrow">→</div>
+    <div class="card">
+      <span class="step-num">ÉTAPE 3 · QUALIFICATION</span>
+      <h3>Séparation du risque réel</h3>
+      <ul>
+        <li>Impact DIC (confidentialité, intégrité, dispo)</li>
+        <li>Exposition Internet vs réseau interne</li>
+        <li>Existence de mesures compensatoires</li>
+        <li>Conséquences contractuelles / RGPD</li>
+        <li>Base directe pour la priorisation</li>
+      </ul>
+    </div>
+  </div>
+  <div class="split">
+    <div class="card crit">
+      <h3>Vulnérabilité critique (traitement immédiat)</h3>
+      <ul>
+        <li>Exploitable directement depuis Internet ou par chaînage simple</li>
+        <li>Touche une application métier ou des données sensibles (clients, financières)</li>
+        <li>Absence de mesure compensatoire efficace (ex. accès admin exposé + faille connue)</li>
+      </ul>
+    </div>
+    <div class="card minor">
+      <h3>Faiblesse mineure (traitement planifié)</h3>
+      <ul>
+        <li>Exposition interne limitée ou prérequis d'exploitation élevés</li>
+        <li>Impact faible sur la confidentialité, l'intégrité et la disponibilité</li>
+        <li>Écart de durcissement isolé couvert par d'autres protections (ex. en-tête HTTP manquant)</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

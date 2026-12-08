@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x800" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .layout { display: grid; grid-template-columns: 1.3fr 1fr; gap: 26px; align-items: start; }
+  .matrix-wrap { display: grid; grid-template-columns: 42px 1fr; gap: 8px; align-items: center; }
+  .y-label { writing-mode: vertical-rl; transform: rotate(180deg); font-weight: 700; color: var(--navy); font-size: 16px; text-align: center; }
+  .matrix { display: grid; grid-template-columns: 110px repeat(4, 1fr); gap: 6px; }
+  .mhead { background: var(--navy); color: #fff; font-weight: 700; font-size: 14px; padding: 10px 6px; text-align: center; border-radius: 8px; }
+  .mhead.corner { background: transparent; color: var(--muted); font-size: 12.5px; }
+  .yrow { background: var(--bg); border: 1px solid var(--light); font-weight: 700; color: var(--navy); font-size: 14px; display: flex; align-items: center; justify-content: center; border-radius: 8px; padding: 8px; text-align: center; }
+  .cell { min-height: 92px; border-radius: 10px; padding: 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; }
+  .c-low { background: #e8f6ed; border: 1px solid #b5e2c4; }
+  .c-med { background: #fef7e0; border: 1px solid #f4da8b; }
+  .c-high { background: #fdebd8; border: 1px solid #f3be8d; }
+  .c-crit { background: #fde4e4; border: 1px solid #f0a8a8; }
+  .pill { background: var(--navy); color: #fff; font-size: 12.5px; font-weight: 700; padding: 5px 9px; border-radius: 999px; text-align: center; line-height: 1.2; box-shadow: 0 2px 4px rgba(15,39,68,.18); }
+  .pill.p1 { background: #b91c1c; }
+  .pill.p2 { background: #c2410c; }
+  .pill.p3 { background: #b45309; }
+  .x-label { text-align: center; font-weight: 700; color: var(--navy); font-size: 16px; margin-top: 8px; padding-left: 110px; }
+  .legend-box li { font-size: 15.5px; padding: 6px 0 6px 26px; }
+  .legend-box li b { color: var(--navy); }
+</style>
+</head>
+<body>
+  <p class="title">Matrice de priorisation des risques identifiés</p>
+  <p class="subtitle">Croisement entre gravité métier (impact DIC, juridique, financier) et vraisemblance (exposition + facilité d'exploitation)</p>
+  <div class="layout">
+    <div>
+      <div class="matrix-wrap">
+        <div class="y-label">Impact métier / DIC</div>
+        <div class="matrix">
+          <div class="mhead corner">Impact \ Exp.</div>
+          <div class="mhead">Faible</div>
+          <div class="mhead">Modérée</div>
+          <div class="mhead">Élevée</div>
+          <div class="mhead">Très élevée</div>
+
+          <div class="yrow">Critique</div>
+          <div class="cell c-med"></div>
+          <div class="cell c-high"></div>
+          <div class="cell c-crit"><span class="pill p1">R2 · Contrôles d'accès insuffisants</span></div>
+          <div class="cell c-crit"><span class="pill p1">R1 · Composants obsolètes exposés</span></div>
+
+          <div class="yrow">Élevé</div>
+          <div class="cell c-low"></div>
+          <div class="cell c-med"></div>
+          <div class="cell c-high"><span class="pill p2">R3 · Services exposés inutilement</span></div>
+          <div class="cell c-crit"><span class="pill p1">R4 · Failles de configuration critiques</span></div>
+
+          <div class="yrow">Modéré</div>
+          <div class="cell c-low"></div>
+          <div class="cell c-med"><span class="pill p3">R5 · Pratiques inégales entre équipes</span></div>
+          <div class="cell c-high"></div>
+          <div class="cell c-high"></div>
+
+          <div class="yrow">Faible</div>
+          <div class="cell c-low"></div>
+          <div class="cell c-low"></div>
+          <div class="cell c-med"></div>
+          <div class="cell c-med"></div>
+        </div>
+      </div>
+      <div class="x-label">Exposition & facilité d'exploitation →</div>
+    </div>
+    <div class="card legend-box">
+      <h3>5 critères de hiérarchisation</h3>
+      <ul>
+        <li><b>Criticité des actifs :</b> applications métiers traitant des données clients, contractuelles et financières.</li>
+        <li><b>Impact DIC :</b> fuite de données (C), altération financière/contractuelle (I), arrêt de service (D).</li>
+        <li><b>Facilité d'exploitation :</b> exploit public connu, absence d'authentification requise.</li>
+        <li><b>Exposition :</b> surface accessible depuis Internet prioritaire sur le réseau interne.</li>
+        <li><b>Conséquences légales :</b> RGPD (notification 72 h), clauses clients, réputation.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

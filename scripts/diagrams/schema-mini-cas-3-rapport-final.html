@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x760" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .top-box { background: var(--navy); color: #fff; border-radius: 14px; padding: 16px 22px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; }
+  .top-box b { font-size: 20px; }
+  .top-box span { font-size: 15.5px; color: #b7dff7; }
+  .dir { border-top: 8px solid var(--navy); }
+  .tech { border-top: 8px solid var(--accent); }
+  .who { font-size: 13.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--accent); margin-bottom: 4px; }
+  .dir .who { color: var(--navy-2); }
+  .card li { font-size: 16px; }
+</style>
+</head>
+<body>
+  <p class="title">Structure du rapport final d'audit à double lecture</p>
+  <p class="subtitle">Un livrable unique conçu à la fois pour la prise de décision stratégique et l'exécution opérationnelle</p>
+  <div class="top-box">
+    <b>Tronc commun introductif</b>
+    <span>Contexte · Objectifs · Périmètre exact · Méthodologie & limites · Référentiels (ANSSI, ISO 27001)</span>
+  </div>
+  <div class="cols">
+    <div class="card dir">
+      <p class="who">Lecture managériale · Direction générale</p>
+      <h3>Synthèse exécutive & pilotage</h3>
+      <ul>
+        <li>Niveau global de maturité et état de santé du SI</li>
+        <li>Top des risques majeurs traduits en impacts métiers, juridiques et financiers</li>
+        <li>Cartographie synthétique de l'exposition (matrice des risques)</li>
+        <li>Plan d'action macro par vagues (priorités, charge, budget estimatif)</li>
+        <li>Indicateurs clés de suivi (KPI) pour les comités de pilotage</li>
+      </ul>
+    </div>
+    <div class="card tech">
+      <p class="who">Lecture opérationnelle · Équipes IT & développement</p>
+      <h3>Dossier technique & remédiation</h3>
+      <ul>
+        <li>Fiches de constats détaillées (localisation, gravité, score, cause profonde)</li>
+        <li>Preuves techniques reproductibles (captures, requêtes, extraits de config)</li>
+        <li>Scénarios d'attaque et chaînes d'exploitation démontrées</li>
+        <li>Mesures correctives concrètes pas à pas + références ANSSI / ISO 27002</li>
+        <li>Critères de validation permettant de clôturer chaque correctif (contre-audit)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="banner">Finalité : faire du rapport final un <strong>outil de pilotage et de gouvernance</strong> sur les mois à venir</div>
+</body>
+</html>

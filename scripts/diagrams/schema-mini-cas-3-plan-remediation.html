@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x760" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .waves { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: stretch; }
+  .wave { display: flex; flex-direction: column; }
+  .whead { color: #fff; border-radius: 12px 12px 0 0; padding: 14px 16px; }
+  .whead span { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; opacity: .9; font-weight: 700; }
+  .whead h3 { color: #fff; font-size: 20px; margin: 4px 0 0; }
+  .w1 .whead { background: #b91c1c; }
+  .w2 .whead { background: #c2410c; }
+  .w3 .whead { background: var(--navy-2); }
+  .w4 .whead { background: var(--navy); }
+  .wbody { flex: 1; background: var(--bg); border: 2px solid var(--light); border-top: none; border-radius: 0 0 12px 12px; padding: 16px; }
+  .wbody ul { list-style: none; }
+  .wbody li { font-size: 15.5px; line-height: 1.4; padding: 6px 0 6px 20px; position: relative; }
+  .wbody li::before { content: ""; position: absolute; left: 2px; top: 14px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  .w1 .wbody li::before { background: #b91c1c; }
+  .w2 .wbody li::before { background: #c2410c; }
+  .effort { margin-top: 12px; padding-top: 10px; border-top: 1px dashed #cbd5e1; font-size: 14px; color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+  <p class="title">Feuille de route de remédiation adaptée aux ressources limitées</p>
+  <p class="subtitle">Échelonner l'effort en 4 vagues pour réduire rapidement l'exposition sans saturer les équipes techniques</p>
+  <div class="waves">
+    <div class="wave w1">
+      <div class="whead"><span>Vague 1 · 0 à 15 jours</span><h3>Quick wins critiques</h3></div>
+      <div class="wbody">
+        <ul>
+          <li>Fermer les services exposés inutilement sur Internet</li>
+          <li>Appliquer les correctifs critiques sur les composants exposés</li>
+          <li>Activer le MFA sur les accès d'administration</li>
+          <li>Révoquer les comptes orphelins ou trop privilégiés</li>
+        </ul>
+        <p class="effort">Effort faible · Réduction de risque maximale</p>
+      </div>
+    </div>
+    <div class="wave w2">
+      <div class="whead"><span>Vague 2 · 15 à 45 jours</span><h3>Sécurisation ciblée</h3></div>
+      <div class="wbody">
+        <ul>
+          <li>Corriger les failles de configuration (TLS, serveurs, WAF)</li>
+          <li>Revoir les droits d'accès sur les données clients et financières</li>
+          <li>Renforcer la journalisation des accès sensibles</li>
+        </ul>
+        <p class="effort">Effort modéré · Protection des actifs clés</p>
+      </div>
+    </div>
+    <div class="wave w3">
+      <div class="whead"><span>Vague 3 · 1 à 3 mois</span><h3>Remise à niveau</h3></div>
+      <div class="wbody">
+        <ul>
+          <li>Mettre à jour ou remplacer les composants obsolètes</li>
+          <li>Industrialiser la gestion des correctifs (MCS)</li>
+          <li>Formaliser un socle commun de durcissement</li>
+        </ul>
+        <p class="effort">Effort soutenu · Résorption de la dette</p>
+      </div>
+    </div>
+    <div class="wave w4">
+      <div class="whead"><span>Vague 4 · 3 à 6 mois</span><h3>Gouvernance durable</h3></div>
+      <div class="wbody">
+        <ul>
+          <li>Harmoniser les pratiques entre toutes les équipes</li>
+          <li>Mettre en place un tableau de bord RSSI / Direction</li>
+          <li>Réaliser un contre-audit de vérification</li>
+        </ul>
+        <p class="effort">Pérennisation · Alignement ISO 27001</p>
+      </div>
+    </div>
+  </div>
+  <div class="banner">Principe directeur : <strong>traiter d'abord ce qui est exposé et exploitable</strong>, puis <strong>supprimer les causes profondes</strong></div>
+</body>
+</html>

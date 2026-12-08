@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x780" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .tbl {
+    display: grid; grid-template-columns: 1.15fr 1.25fr 1.15fr;
+    border: 2px solid var(--light); border-radius: 16px; overflow: hidden;
+  }
+  .tbl > div { padding: 14px 16px; font-size: 15.5px; border-bottom: 1px solid #e5edf4; line-height: 1.4; }
+  .th { background: var(--navy); color: #fff; font-weight: 700; font-size: 17px; }
+  .th.mid { background: var(--navy-2); }
+  .th.right { background: #266b96; }
+  .c1 { background: #fff; font-weight: 600; color: var(--navy); border-right: 1px solid #e5edf4; }
+  .c2 { background: #f8fbfe; border-right: 1px solid #e5edf4; }
+  .c3 { background: #fff; }
+  .alt .c1, .alt .c3 { background: #fafcfe; }
+  .alt .c2 { background: #f1f7fc; }
+  .badge { display: inline-block; font-size: 12.5px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: var(--light); color: var(--navy); margin-bottom: 4px; }
+</style>
+</head>
+<body>
+  <p class="title">Corrélation des constats avec l'ANSSI et l'ISO/IEC 27001</p>
+  <p class="subtitle">Ancrer chaque constat technique dans un langage commun reconnu par la direction, les équipes et les clients</p>
+  <div class="tbl">
+    <div class="th">Constat issu de l'audit</div>
+    <div class="th mid">Bonnes pratiques ANSSI associées</div>
+    <div class="th right">Alignement ISO/IEC 27001 / 27002</div>
+
+    <div class="c1">Failles de configuration</div>
+    <div class="c2"><span class="badge">Hygiène informatique</span><br />Durcissement des systèmes, chiffrement TLS, suppression des paramètres par défaut.</div>
+    <div class="c3"><span class="badge">A.8.9</span> Gestion de la configuration sécurisée.</div>
+
+    <div class="c1">Services exposés inutilement</div>
+    <div class="c2"><span class="badge">Architecture & filtrage</span><br />Réduction de la surface d'attaque, cloisonnement réseau, filtrage strict en DMZ.</div>
+    <div class="c3"><span class="badge">A.8.20 / A.8.22</span> Sécurité et cloisonnement des réseaux.</div>
+
+    <div class="c1">Composants logiciels obsolètes</div>
+    <div class="c2"><span class="badge">Maintien en condition de sécurité</span><br />Inventaire des actifs, veille vulnérabilités et politique de mise à jour régulière.</div>
+    <div class="c3"><span class="badge">A.8.8</span> Gestion des vulnérabilités techniques.</div>
+
+    <div class="c1">Contrôles d'accès insuffisants</div>
+    <div class="c2"><span class="badge">Administration sécurisée</span><br />Moindre privilège, MFA, séparation des comptes d'administration et revue des droits.</div>
+    <div class="c3"><span class="badge">A.5.15 / A.8.2</span> Contrôle d'accès et droits privilégiés.</div>
+
+    <div class="c1">Pratiques inégales selon les équipes</div>
+    <div class="c2"><span class="badge">Gouvernance & sensibilisation</span><br />Socle commun de procédures, sensibilisation régulière et contrôles périodiques.</div>
+    <div class="c3"><span class="badge">Clause 7 / A.6.3</span> Compétences, sensibilisation et gouvernance SMSI.</div>
+  </div>
+  <div class="banner">Intérêt : <strong>objectiver les constats</strong> · <strong>mesurer la maturité</strong> · <strong>préparer la conformité / certification</strong></div>
+</body>
+</html>

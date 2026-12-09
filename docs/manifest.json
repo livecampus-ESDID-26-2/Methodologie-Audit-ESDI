@@ -1,6 +1,6 @@
 {
   "title": "Méthodologie d'Audit",
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "categories": [
     {
       "id": "cours",
@@ -27,6 +27,16 @@
           "path": "pages/cours/chapitre-3-analyse-des-resultats-et-recommandations.html"
         },
         {
+          "id": "chapitre-4-bonnes-pratiques-anssi-pour-les-audits-techniques",
+          "title": "Chapitre 4 – Bonnes pratiques ANSSI pour les audits techniques",
+          "path": "pages/cours/chapitre-4-bonnes-pratiques-anssi-pour-les-audits-techniques.html"
+        },
+        {
+          "id": "chapitre-5-documents-et-livrables-a-preparer",
+          "title": "Chapitre 5 – Documents et livrables à préparer",
+          "path": "pages/cours/chapitre-5-documents-et-livrables-a-preparer.html"
+        },
+        {
           "id": "complement-numbers-stations-cryptographie-masque-jetable",
           "title": "Complément – Numbers Stations : renseignement et cryptographie à masque jetable",
           "path": "pages/cours/complement-numbers-stations-cryptographie-masque-jetable.html"
@@ -51,6 +61,11 @@
           "id": "METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N3",
           "title": "QUIZ N3",
           "path": "pages/qcm/METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N3.html"
+        },
+        {
+          "id": "METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N4",
+          "title": "QUIZ N4",
+          "path": "pages/qcm/METHODOLOGIE_AUDIT_MASIA_ANTOINE_QUIZ_N4.html"
         }
       ]
     },

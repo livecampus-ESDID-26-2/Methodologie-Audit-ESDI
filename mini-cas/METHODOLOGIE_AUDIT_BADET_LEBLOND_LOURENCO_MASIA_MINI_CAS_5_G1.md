@@ -56,7 +56,7 @@ Pour remédier à l'hétérogénéité actuelle des livrables et valoriser son e
 |-----------------------------|-------------------------------------------------|
 | **Identifiant unique de traçabilité** (`VULN-XX → RISQUE-XX → RECO-XX`) | Supprime toute rupture entre la détection technique, la cotation du risque et le plan de remédiation. |
 | **Ancrage ANSSI** (guide d'hygiène, administration sécurisée, architecture) | Offre un cadre reconnu et objectif, particulièrement attendu par les collectivités et les PME. |
-| **Complémentarité Nessus + Burp Suite** | Couvre à la fois l'infrastructure (Nessus) et les applications web (Burp Suite) avec des preuves contextualisées par l'auditeur. |
+| **Complémentarité Nessus + Burp Suite** | Couvre à la fois l'infrastructure (Nessus) et les applications web (Burp Suite) avec des preuves contextualisées et anonymisées (données sensibles ou personnelles masquées). |
 
 > **Facteur clé de succès :** les modèles seuls ne suffisent pas ; ils doivent être accompagnés d'une **revue qualité systématique par un pair** avant envoi au client et d'une **bibliothèque centralisée de gabarits** utilisée par tous les auditeurs.
 
@@ -64,7 +64,7 @@ Pour remédier à l'hétérogénéité actuelle des livrables et valoriser son e
 
 ### 1. Documents à préparer avant le démarrage d'un audit technique
 
-La professionnalisation d'un audit commence bien avant le premier scan. Les documents de préparation constituent la **colonne vertébrale contractuelle et opérationnelle** de la mission : ils lèvent les ambiguïtés, protègent juridiquement l'entreprise de services et alignent les attentes avec le client.
+La qualité et la rigueur d'un audit se construisent dès la phase de préparation, avant même le lancement des premiers tests techniques. Les documents de préparation constituent la **colonne vertébrale contractuelle et opérationnelle** de la mission : ils lèvent les ambiguïtés, protègent juridiquement l'entreprise de services et alignent les attentes avec le client.
 
 ![Chaîne documentaire standardisée d'un audit technique](images/schema-mini-cas-5-chaine-documentaire.png)
 *Schéma 1 — Organisation complète de la chaîne documentaire standardisée : préparation, exécution et restitution.*
@@ -116,7 +116,7 @@ Pour corriger l'inégalité de détail constatée entre auditeurs, chaque faille
 | **Identifiant unique & titre explicite** | Code traçable (ex. `VULN-01`) + intitulé clair résumant la nature de la faille. | Permet le suivi dans un outil de tickets, le croisement exact avec le plan d'action (`RECO-01`) et le suivi en contre-audit. |
 | **Description claire de la vulnérabilité** | Explication technique précise du mécanisme défaillant et de sa cause profonde (configuration, obsolescence, contrôle d'accès, code). | Permet aux administrateurs et développeurs de comprendre *pourquoi* la faille existe et d'éviter un correctif superficiel. |
 | **Systèmes ou composants concernés** | Localisation exacte dans le périmètre : serveur, adresse IP, port, URL, version logicielle ou module applicatif. | Élimine toute perte de temps en recherche : l'équipe sait immédiatement sur quel équipement ou ligne de code intervenir. |
-| **Preuves techniques associées** | Captures annotées, requêtes/réponses HTTP (Burp Suite), extraits de configuration ou résultats qualifiés (Nessus), horodatés. | Assure la **reproductibilité** : l'équipe IT peut rejouer la faille avant correction, puis vérifier que le correctif l'a bien supprimée. |
+| **Preuves techniques associées** | Captures annotées, requêtes/réponses HTTP (Burp Suite), extraits de configuration ou résultats qualifiés (Nessus), horodatés et **expurgés de toute donnée sensible, personnelle ou confidentielle** (masquage des identifiants, jetons, mots de passe ou données clients/administrés). | Assure la **reproductibilité** sans exposer d'informations confidentielles dans le rapport : l'équipe IT peut rejouer la faille avant correction, puis vérifier que le correctif l'a bien supprimée. |
 | **Impact potentiel & scénario d'attaque** | Conséquences concrètes sur la confidentialité, l'intégrité et la disponibilité (DIC) et conditions d'exploitation observées. | Aide l'équipe technique à mesurer la dangerosité réelle et à justifier l'urgence d'une mise en production auprès des métiers. |
 | **Niveau de gravité / risque** | Cotation homogène (Critique, Élevé, Modéré, Faible) basée sur l'impact et la facilité d'exploitation + référence ANSSI / CVE / OWASP. | Permet d'ordonnancer les corrections dans le plan de charge en traitant d'abord les urgences réelles. |
 | **Mesure corrective & critère de clôture** | Action technique concrète, mesure palliative temporaire si nécessaire et test de validation final. | Donne une feuille de route prête à appliquer et un critère objectif pour clôturer la vulnérabilité. |
@@ -135,7 +135,7 @@ Les clients de l'entreprise étant majoritairement des **PME et des collectivit�
 1. **Clarté et lisibilité adaptées à des publics variés :**
    - Rédiger une **synthèse managériale** (2 à 4 pages) exempte de jargon technique, traduisant les failles en enjeux compréhensibles pour une PME ou une collectivité (arrêt de service public ou d'activité, fuite de données administrés/clients, responsabilité RGPD).
    - Inclure des **visuels synthétiques** (graphique de répartition par gravité, matrice des risques, cartographie simplifiée) et un glossaire court pour les termes incontournables.
-   - Réserver les détails techniques, preuves brutes et commandes de correction au **dossier technique** destiné aux administrateurs ou infogérants.
+   - Réserver les détails techniques, preuves anonymisées (avec masquage systématique des données sensibles, personnelles ou confidentielles) et commandes de correction au **dossier technique** destiné aux administrateurs ou infogérants.
 2. **Structure claire, cohérente et distinction explicite :**
    - Appliquer le **même plan type** pour toutes les missions : (1) contexte, périmètre et méthodologie, (2) synthèse exécutive et maturité globale, (3) cartographie et vue d'ensemble des constats, (4) catalogue des fiches de vulnérabilités, (5) plan d'action priorisé et annexes.
    - **Séparer nettement trois niveaux** qui sont souvent confondus : le **constat** (fait technique observé et prouvé), le **risque** (conséquence métier/DIC si la faille est exploitée) et la **recommandation** (action corrective à mener).
@@ -158,7 +158,7 @@ Pour passer d'une approche artisanale à une démarche industrialisée et crédi
 | Outil | Périmètre couvert | Apport concret dans la production des livrables | Précaution d'intégration |
 |-------|-------------------|-------------------------------------------------|--------------------------|
 | **Nessus** | Systèmes, réseaux, équipements et infrastructures. | Offre une **vision globale et automatisée** : recense les vulnérabilités connues (CVE), versions obsolètes, configurations faibles et produit des rapports techniques structurés qui alimentent l'inventaire et les fiches d'infrastructure. | **Ne jamais livrer un export brut :** filtrer les faux positifs, regrouper les constats redondants et contextualiser selon l'exposition réelle. |
-| **Burp Suite** | Applications web, portails usagers/clients et API. | Permet une **analyse approfondie et ciblée** des échanges HTTP/HTTPS : révèle les injections, failles d'authentification, défauts de gestion de session et erreurs de logique métier invisibles aux scanners génériques ; fournit des **preuves exactes et reproductibles**. | Respecter strictement le périmètre et les comptes autorisés ; anonymiser les données sensibles éventuellement visibles dans les captures. |
+| **Burp Suite** | Applications web, portails usagers/clients et API. | Permet une **analyse approfondie et ciblée** des échanges HTTP/HTTPS : révèle les injections, failles d'authentification, défauts de gestion de session et erreurs de logique métier invisibles aux scanners génériques ; fournit des **preuves exactes et reproductibles**. | Respecter strictement le périmètre et les comptes autorisés ; **masquer systématiquement les données sensibles, personnelles ou confidentielles** (identifiants, jetons, données clients/administrés) avant toute intégration dans le rapport. |
 
 #### Intégration de la documentation ANSSI et renforcement de la crédibilité
 
@@ -187,7 +187,7 @@ Pour déployer efficacement cette standardisation au sein de l'entreprise de ser
 | Action recommandée | Responsable | Bénéfice attendu |
 |--------------------|-------------|------------------|
 | **Intégrer un catalogue interne de constats types reliés aux guides ANSSI** (hygiène informatique, administration sécurisée, architecture) dans le modèle de fiche de vulnérabilité. | Équipe d'audit | Accélère la rédaction tout en garantissant l'objectivité et l'alignement ANSSI de chaque recommandation. |
-| **Formaliser la procédure d'exploitation des outils (Nessus et Burp Suite)** : interdiction des exports bruts non qualifiés, règles d'anonymisation des preuves et structuration des captures. | Lead technique audit | Renforce la fiabilité des preuves techniques et la lisibilité des livrables. |
+| **Formaliser la procédure d'exploitation des outils (Nessus et Burp Suite)** : interdiction des exports bruts non qualifiés, règles strictes de masquage des données sensibles ou personnelles dans les preuves et structuration des captures. | Lead technique audit | Renforce la fiabilité des preuves techniques, évite toute fuite d'information dans le rapport et améliore la lisibilité des livrables. |
 | **Mettre en place une relecture qualité systématique par un pair** avant envoi au client (vérification de la clarté de la synthèse managériale, de la hiérarchisation et de la traçabilité). | Direction technique | Garantit un niveau de qualité homogène, en particulier pour les décideurs non techniques. |
 
 ### Priorité 3 — Industrialisation et amélioration continue (3 à 6 mois)

@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td><strong>Complémentarité Nessus + Burp Suite</strong></td>
-<td>Couvre à la fois l&rsquo;infrastructure (Nessus) et les applications web (Burp Suite) avec des preuves contextualisées par l&rsquo;auditeur.</td>
+<td>Couvre à la fois l&rsquo;infrastructure (Nessus) et les applications web (Burp Suite) avec des preuves contextualisées et anonymisées (données sensibles ou personnelles masquées).</td>
 </tr>
 </tbody>
 </table>
@@ -269,7 +269,7 @@
 </blockquote>
 <h2 id="reponses-aux-taches">Réponses aux tâches</h2>
 <h3 id="1-documents-a-preparer-avant-le-demarrage-d-un-audit-technique">1. Documents à préparer avant le démarrage d&rsquo;un audit technique</h3>
-<p>La professionnalisation d&rsquo;un audit commence bien avant le premier scan. Les documents de préparation constituent la <strong>colonne vertébrale contractuelle et opérationnelle</strong> de la mission : ils lèvent les ambiguïtés, protègent juridiquement l&rsquo;entreprise de services et alignent les attentes avec le client.</p>
+<p>La qualité et la rigueur d&rsquo;un audit se construisent dès la phase de préparation, avant même le lancement des premiers tests techniques. Les documents de préparation constituent la <strong>colonne vertébrale contractuelle et opérationnelle</strong> de la mission : ils lèvent les ambiguïtés, protègent juridiquement l&rsquo;entreprise de services et alignent les attentes avec le client.</p>
 <p><img class="doc-schema" alt="Chaîne documentaire standardisée d'un audit technique" src="../../assets/images/schema-mini-cas-5-chaine-documentaire.png">
 <em>Schéma 1 — Organisation complète de la chaîne documentaire standardisée : préparation, exécution et restitution.</em></p>
 <div class="keep-together"><h4>Catalogue des documents préalables et rôle respectif</h4>
@@ -384,8 +384,8 @@
 </tr>
 <tr>
 <td><strong>Preuves techniques associées</strong></td>
-<td>Captures annotées, requêtes/réponses HTTP (Burp Suite), extraits de configuration ou résultats qualifiés (Nessus), horodatés.</td>
-<td>Assure la <strong>reproductibilité</strong> : l&rsquo;équipe IT peut rejouer la faille avant correction, puis vérifier que le correctif l&rsquo;a bien supprimée.</td>
+<td>Captures annotées, requêtes/réponses HTTP (Burp Suite), extraits de configuration ou résultats qualifiés (Nessus), horodatés et <strong>expurgés de toute donnée sensible, personnelle ou confidentielle</strong> (masquage des identifiants, jetons, mots de passe ou données clients/administrés).</td>
+<td>Assure la <strong>reproductibilité</strong> sans exposer d&rsquo;informations confidentielles dans le rapport : l&rsquo;équipe IT peut rejouer la faille avant correction, puis vérifier que le correctif l&rsquo;a bien supprimée.</td>
 </tr>
 <tr>
 <td><strong>Impact potentiel &amp; scénario d&rsquo;attaque</strong></td>
@@ -414,7 +414,7 @@
 <li><strong>Clarté et lisibilité adaptées à des publics variés :</strong>
    - Rédiger une <strong>synthèse managériale</strong> (2 à 4 pages) exempte de jargon technique, traduisant les failles en enjeux compréhensibles pour une PME ou une collectivité (arrêt de service public ou d&rsquo;activité, fuite de données administrés/clients, responsabilité RGPD).
    - Inclure des <strong>visuels synthétiques</strong> (graphique de répartition par gravité, matrice des risques, cartographie simplifiée) et un glossaire court pour les termes incontournables.
-   - Réserver les détails techniques, preuves brutes et commandes de correction au <strong>dossier technique</strong> destiné aux administrateurs ou infogérants.</li>
+   - Réserver les détails techniques, preuves anonymisées (avec masquage systématique des données sensibles, personnelles ou confidentielles) et commandes de correction au <strong>dossier technique</strong> destiné aux administrateurs ou infogérants.</li>
 <li><strong>Structure claire, cohérente et distinction explicite :</strong>
    - Appliquer le <strong>même plan type</strong> pour toutes les missions : (1) contexte, périmètre et méthodologie, (2) synthèse exécutive et maturité globale, (3) cartographie et vue d&rsquo;ensemble des constats, (4) catalogue des fiches de vulnérabilités, (5) plan d&rsquo;action priorisé et annexes.
    - <strong>Séparer nettement trois niveaux</strong> qui sont souvent confondus : le <strong>constat</strong> (fait technique observé et prouvé), le <strong>risque</strong> (conséquence métier/DIC si la faille est exploitée) et la <strong>recommandation</strong> (action corrective à mener).
@@ -449,7 +449,7 @@
 <td><strong>Burp Suite</strong></td>
 <td>Applications web, portails usagers/clients et API.</td>
 <td>Permet une <strong>analyse approfondie et ciblée</strong> des échanges HTTP/HTTPS : révèle les injections, failles d&rsquo;authentification, défauts de gestion de session et erreurs de logique métier invisibles aux scanners génériques ; fournit des <strong>preuves exactes et reproductibles</strong>.</td>
-<td>Respecter strictement le périmètre et les comptes autorisés ; anonymiser les données sensibles éventuellement visibles dans les captures.</td>
+<td>Respecter strictement le périmètre et les comptes autorisés ; <strong>masquer systématiquement les données sensibles, personnelles ou confidentielles</strong> (identifiants, jetons, données clients/administrés) avant toute intégration dans le rapport.</td>
 </tr>
 </tbody>
 </table>
@@ -507,9 +507,9 @@
 <td>Accélère la rédaction tout en garantissant l&rsquo;objectivité et l&rsquo;alignement ANSSI de chaque recommandation.</td>
 </tr>
 <tr>
-<td><strong>Formaliser la procédure d&rsquo;exploitation des outils (Nessus et Burp Suite)</strong> : interdiction des exports bruts non qualifiés, règles d&rsquo;anonymisation des preuves et structuration des captures.</td>
+<td><strong>Formaliser la procédure d&rsquo;exploitation des outils (Nessus et Burp Suite)</strong> : interdiction des exports bruts non qualifiés, règles strictes de masquage des données sensibles ou personnelles dans les preuves et structuration des captures.</td>
 <td>Lead technique audit</td>
-<td>Renforce la fiabilité des preuves techniques et la lisibilité des livrables.</td>
+<td>Renforce la fiabilité des preuves techniques, évite toute fuite d&rsquo;information dans le rapport et améliore la lisibilité des livrables.</td>
 </tr>
 <tr>
 <td><strong>Mettre en place une relecture qualité systématique par un pair</strong> avant envoi au client (vérification de la clarté de la synthèse managériale, de la hiérarchisation et de la traçabilité).</td>

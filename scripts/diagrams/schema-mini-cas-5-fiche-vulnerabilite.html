@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x780" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .sheet { border: 2px solid var(--navy); border-radius: 16px; overflow: hidden; background: #fff; }
+  .shead { background: var(--navy); color: #fff; padding: 16px 22px; display: flex; justify-content: space-between; align-items: center; }
+  .shead b { font-size: 20px; }
+  .badges { display: flex; gap: 10px; }
+  .b { padding: 5px 12px; border-radius: 999px; font-size: 13.5px; font-weight: 700; }
+  .b-id { background: var(--accent); color: #fff; }
+  .b-sev { background: #dc2626; color: #fff; }
+  .b-ref { background: #e2e8f0; color: var(--navy); }
+  .sbody { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 20px; background: var(--bg); }
+  .box { background: #fff; border: 1px solid var(--light); border-radius: 12px; padding: 14px 16px; }
+  .box h4 { font-size: 15.5px; color: var(--navy); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; border-bottom: 2px solid var(--light); padding-bottom: 4px; }
+  .box p { font-size: 15px; line-height: 1.4; color: var(--text); }
+  .box small { display: block; margin-top: 6px; font-size: 13.5px; color: var(--accent); font-weight: 600; }
+  .full { grid-column: span 2; }
+</style>
+</head>
+<body>
+  <p class="title">Modèle standardisé de fiche de vulnérabilité</p>
+  <p class="subtitle">Format homogène garantissant compréhension immédiate, reproductibilité et traçabilité vers la remédiation</p>
+  <div class="sheet">
+    <div class="shead">
+      <b>Fiche de constat technique — Modèle type</b>
+      <div class="badges">
+        <span class="b b-id">ID : VULN-01</span>
+        <span class="b b-sev">Gravité : Critique</span>
+        <span class="b b-ref">Réf. ANSSI / OWASP / CVE</span>
+      </div>
+    </div>
+    <div class="sbody">
+      <div class="box">
+        <h4>1. Description claire & localisation</h4>
+        <p>Intitulé explicite, nature de la faiblesse, systèmes, URL, ports ou composants exacts concernés dans le périmètre.</p>
+        <small>→ Utilité IT : savoir immédiatement où intervenir sans ambiguïté.</small>
+      </div>
+      <div class="box">
+        <h4>2. Preuves techniques reproductibles</h4>
+        <p>Captures d'écran annotées, requêtes/réponses HTTP (Burp), extraits de config ou résultat qualifié (Nessus), horodatage.</p>
+        <small>→ Utilité IT : reproduire la faille et valider ensuite le correctif.</small>
+      </div>
+      <div class="box">
+        <h4>3. Impact potentiel & scénario d'attaque</h4>
+        <p>Conséquences concrètes sur la confidentialité, l'intégrité et la disponibilité (DIC) + conditions d'exploitation observées.</p>
+        <small>→ Utilité IT & Direction : comprendre le risque réel, pas juste un score.</small>
+      </div>
+      <div class="box">
+        <h4>4. Cotation du risque & gravité</h4>
+        <p>Niveau de gravité justifié (Critique / Élevé / Modéré / Faible), facilité d'exploitation, exposition Internet ou interne.</p>
+        <small>→ Utilité IT : arbitrer l'ordre de traitement dans la charge de travail.</small>
+      </div>
+      <div class="box full">
+        <h4>5. Mesure corrective recommandée & critère de clôture (lien RECO-01)</h4>
+        <p>Action technique concrète pas à pas, mesure palliative si besoin, référence ANSSI / ISO 27002 associée et test de vérification permettant de clôturer le constat lors du contre-audit.</p>
+        <small>→ Traçabilité complète : VULN-01 ↔ RISQUE-01 ↔ RECO-01</small>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

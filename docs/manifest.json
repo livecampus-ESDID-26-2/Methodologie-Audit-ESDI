@@ -87,6 +87,11 @@
           "id": "METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_3_G1",
           "title": "MINI CAS 3",
           "path": "pages/mini-cas/METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_3_G1.html"
+        },
+        {
+          "id": "METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_5_G1",
+          "title": "MINI CAS 5",
+          "path": "pages/mini-cas/METHODOLOGIE_AUDIT_BADET_LEBLOND_LOURENCO_MASIA_MINI_CAS_5_G1.html"
         }
       ]
     }

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x760" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .stack { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 20px; }
+  .pil { background: var(--navy); color: #fff; border-radius: 12px; padding: 14px 16px; }
+  .pil b { display: block; font-size: 16.5px; color: #9fd6f5; margin-bottom: 4px; }
+  .pil p { font-size: 14.5px; line-height: 1.35; }
+  .card h3 { font-size: 19px; }
+  .card li { font-size: 15.5px; padding: 5px 0 5px 24px; }
+  .card li::before { top: 13px; width: 8px; height: 8px; }
+  .dir { border-top: 8px solid var(--navy); }
+  .tech { border-top: 8px solid var(--accent); }
+</style>
+</head>
+<body>
+  <p class="title">Principes et structure du rapport final d'audit</p>
+  <p class="subtitle">Un guide de rédaction unique pour garantir homogénéité, pédagogie et exploitabilité chez les PME et collectivités</p>
+  <div class="pillars">
+    <div class="pil"><b>1. Structure cohérente</b><p>Même plan type pour chaque client : contexte, synthèse, constats, plan d'action.</p></div>
+    <div class="pil"><b>2. Séparation claire</b><p>Distinguer explicitement faits techniques (constats), enjeux (risques) et actions (recos).</p></div>
+    <div class="pil"><b>3. Double lisibilité</b><p>Langage clair sans jargon pour les décideurs ; précision technique pour les admins.</p></div>
+    <div class="pil"><b>4. Hiérarchisation</b><p>Classement visuel par criticité et horizon de correction (P1 / P2 / P3).</p></div>
+  </div>
+  <div class="stack">
+    <div class="card dir">
+      <h3>Partie 1 · Synthèse managériale (PME / Collectivités)</h3>
+      <ul>
+        <li>Rappel du contexte, du périmètre exact et des objectifs</li>
+        <li>Indicateur global de maturité et points forts relevés</li>
+        <li>Top des risques majeurs expliqués en impacts métiers / usagers</li>
+        <li>Matrice de priorisation et feuille de route budgétaire / délais</li>
+        <li>Table de traçabilité Constats ↔ Risques ↔ Recommandations</li>
+      </ul>
+    </div>
+    <div class="card tech">
+      <h3>Partie 2 · Dossier technique & annexes</h3>
+      <ul>
+        <li>Méthodologie détaillée, outils utilisés et limites éventuelles</li>
+        <li>Cartographie de l'architecture et de la surface exposée</li>
+        <li>Catalogue complet des fiches de vulnérabilités (VULN-XX)</li>
+        <li>Mesures correctives détaillées alignées ANSSI / ISO 27002</li>
+        <li>Annexes techniques (inventaires, preuves, check-list de contre-audit)</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

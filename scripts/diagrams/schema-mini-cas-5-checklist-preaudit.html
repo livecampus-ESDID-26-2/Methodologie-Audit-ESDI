@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x760" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .wide { grid-column: span 3; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .card { padding: 18px 20px; }
+  .card h3 { font-size: 19px; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+  .num { background: var(--navy); color: #fff; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; }
+  .chk li { font-size: 15.5px; padding: 5px 0 5px 28px; }
+  .chk li::before { content: "☐"; background: none; color: var(--accent); font-size: 18px; font-weight: 700; top: 3px; left: 2px; width: auto; height: auto; border-radius: 0; }
+  .gate { background: var(--ok-bg); border: 2px solid #a7d9b8; border-radius: 14px; padding: 14px 20px; margin-top: 18px; display: flex; justify-content: space-between; align-items: center; }
+  .gate b { color: var(--ok); font-size: 18px; }
+  .gate span { font-size: 15.5px; color: var(--text); }
+</style>
+</head>
+<body>
+  <p class="title">Structure de la check-list de pré-audit (Go / No-Go)</p>
+  <p class="subtitle">Cinq blocs de contrôle systématiques pour éliminer les blocages et sécuriser le démarrage de l'exécution</p>
+  <div class="grid">
+    <div class="card chk">
+      <h3><span class="num">1</span> Cadre juridique & périmètre</h3>
+      <ul>
+        <li>Fiche de préparation signée</li>
+        <li>Périmètre inclus / exclus validé</li>
+        <li>Autorisations tiers / hébergeur</li>
+        <li>Clause de confidentialité (NDA)</li>
+      </ul>
+    </div>
+    <div class="card chk">
+      <h3><span class="num">2</span> Accès & prérequis techniques</h3>
+      <ul>
+        <li>Comptes de test par rôle créés</li>
+        <li>Accès VPN / IP sources autorisées</li>
+        <li>Environnement cible prêt (préprod/prod)</li>
+        <li>Sauvegardes récentes vérifiées</li>
+      </ul>
+    </div>
+    <div class="card chk">
+      <h3><span class="num">3</span> Documentation d'entrée</h3>
+      <ul>
+        <li>Schéma réseau et architecture</li>
+        <li>Inventaire applications, IP, URL</li>
+        <li>Matrice de flux et actifs critiques</li>
+        <li>Politiques de sécurité existantes</li>
+      </ul>
+    </div>
+    <div class="wide">
+      <div class="card chk">
+        <h3><span class="num">4</span> Disponibilité & gouvernance</h3>
+        <ul>
+          <li>Point focal client et référent IT désignés</li>
+          <li>Contacts d'urgence et procédure d'arrêt des tests validés</li>
+          <li>Calendrier des points de suivi et de restitution fixé</li>
+        </ul>
+      </div>
+      <div class="card chk">
+        <h3><span class="num">5</span> Plages horaires & règles d'engagement</h3>
+        <ul>
+          <li>Créneaux autorisés pour les tests intrusifs confirmés</li>
+          <li>Interdictions explicites rappelées (pas de DoS ni destruction)</li>
+          <li>Supervision / SOC prévenus si nécessaire</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="gate">
+    <b>Décision GO / NO-GO :</b>
+    <span>Tout point bloquant non coché (bloc 1, 2 ou 5) reporte le lancement technique jusqu'à levée du verrou.</span>
+  </div>
+</body>
+</html>

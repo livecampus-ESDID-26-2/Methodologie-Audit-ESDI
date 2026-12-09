@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x760" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .row { display: grid; grid-template-columns: 1fr 1fr 44px 1.15fr; gap: 14px; align-items: stretch; }
+  .arrow { display: flex; align-items: center; justify-content: center; font-size: 34px; color: var(--accent); font-weight: 700; }
+  .tool { border-top: 8px solid var(--navy-2); }
+  .burp { border-top: 8px solid var(--accent); }
+  .anssi { border-top: 8px solid var(--navy); background: #eef7fd; border-color: #b7dcf2; border-top-color: var(--navy); }
+  .sub { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); margin-bottom: 4px; }
+  .tool .sub { color: var(--navy-2); }
+  .anssi .sub { color: var(--navy); }
+  .card h3 { font-size: 20px; margin-bottom: 10px; }
+  .card li { font-size: 15.5px; padding: 5px 0 5px 24px; }
+  .card li::before { top: 13px; width: 8px; height: 8px; }
+  .foot-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 18px; }
+  .pill-box { background: var(--navy); color: #fff; border-radius: 12px; padding: 13px 16px; text-align: center; font-size: 15.5px; }
+  .pill-box strong { color: #9fd6f5; display: block; margin-bottom: 2px; }
+</style>
+</head>
+<body>
+  <p class="title">Intégration des outils (Nessus, Burp Suite) et de la documentation ANSSI</p>
+  <p class="subtitle">Transformer des données techniques brutes en livrables qualifiés, traçables et crédibles</p>
+  <div class="row">
+    <div class="card tool">
+      <p class="sub">Infrastructure & réseaux</p>
+      <h3>Nessus</h3>
+      <ul>
+        <li>Scan automatisé sur large périmètre</li>
+        <li>Vulnérabilités connues (CVE) et logiciels obsolètes</li>
+        <li>Audit de configurations systèmes et réseau</li>
+        <li>Vue globale de l'exposition technique</li>
+      </ul>
+    </div>
+    <div class="card burp">
+      <p class="sub">Applications web & API</p>
+      <h3>Burp Suite</h3>
+      <ul>
+        <li>Interception fine HTTP / HTTPS</li>
+        <li>Injections, authentification, gestion de session</li>
+        <li>Tests manuels de logique métier</li>
+        <li>Preuves d'exploitation réalistes et reproductibles</li>
+      </ul>
+    </div>
+    <div class="arrow">→</div>
+    <div class="card anssi">
+      <p class="sub">Validation humaine & cadrage ANSSI</p>
+      <h3>Production des livrables</h3>
+      <ul>
+        <li>Élimination des faux positifs (expertise auditeur)</li>
+        <li>Rattachement aux guides ANSSI (hygiène, admin, architecture)</li>
+        <li>Harmonisation des fiches de vulnérabilités</li>
+        <li>Justification objective des recommandations</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-grid">
+    <div class="pill-box"><strong>Couverture maîtrisée</strong>Infra (Nessus) + Web (Burp Suite) sans angle mort</div>
+    <div class="pill-box"><strong>Preuves incontestables</strong>Exports qualifiés + scénarios reproductibles</div>
+    <div class="pill-box"><strong>Crédibilité renforcée</strong>Références ANSSI reconnues par PME & collectivités</div>
+  </div>
+</body>
+</html>

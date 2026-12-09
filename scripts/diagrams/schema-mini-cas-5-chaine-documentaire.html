@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="size" content="1400x760" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .phases { display: grid; grid-template-columns: 1fr 38px 1fr 38px 1fr; align-items: stretch; gap: 8px; }
+  .arrow { display: flex; align-items: center; justify-content: center; font-size: 32px; color: var(--accent); font-weight: 700; }
+  .phead { color: #fff; border-radius: 12px 12px 0 0; padding: 14px 18px; }
+  .phead span { font-size: 12.5px; text-transform: uppercase; letter-spacing: .05em; opacity: .88; font-weight: 700; }
+  .phead h3 { color: #fff; font-size: 20px; margin: 4px 0 0; }
+  .p1 .phead { background: var(--navy); }
+  .p2 .phead { background: var(--navy-2); }
+  .p3 .phead { background: #266b96; }
+  .pbody { background: var(--bg); border: 2px solid var(--light); border-top: none; border-radius: 0 0 12px 12px; padding: 16px 18px; flex: 1; }
+  .col { display: flex; flex-direction: column; }
+  .doc-item { background: #fff; border: 1px solid #d7e5f2; border-left: 5px solid var(--accent); border-radius: 8px; padding: 11px 14px; margin-bottom: 11px; }
+  .doc-item:last-child { margin-bottom: 0; }
+  .doc-item b { display: block; color: var(--navy); font-size: 16px; margin-bottom: 3px; }
+  .doc-item p { font-size: 14.5px; color: var(--muted); line-height: 1.35; }
+</style>
+</head>
+<body>
+  <p class="title">Chaîne documentaire standardisée d'un audit technique</p>
+  <p class="subtitle">Assurer la traçabilité de bout en bout entre le cadrage initial, les tests techniques et la restitution client</p>
+  <div class="phases">
+    <div class="col p1">
+      <div class="phead"><span>Phase 1 · Avant le démarrage</span><h3>Cadrage & préparation</h3></div>
+      <div class="pbody">
+        <div class="doc-item"><b>Fiche de préparation d'audit</b><p>Formalise contexte, objectifs, périmètre, méthodes, contraintes et signatures.</p></div>
+        <div class="doc-item"><b>Check-list de pré-audit</b><p>Valide tous les prérequis (accès, docs, plages horaires) avant le Go / No-Go.</p></div>
+        <div class="doc-item"><b>Modèle de planification</b><p>Structure les phases, jalons, intervenants et créneaux autorisés.</p></div>
+        <div class="doc-item"><b>Convention & NDA</b><p>Sécurise juridiquement la mission et la confidentialité des données.</p></div>
+      </div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="col p2">
+      <div class="phead"><span>Phase 2 · Pendant l'exécution</span><h3>Collecte & constats</h3></div>
+      <div class="pbody">
+        <div class="doc-item"><b>Journal de suivi des tests</b><p>Horodate chaque action menée dans le périmètre autorisé.</p></div>
+        <div class="doc-item"><b>Exports outils contextualisés</b><p>Résultats qualifiés Nessus (infra) et Burp Suite (web), sans faux positifs.</p></div>
+        <div class="doc-item"><b>Fiches de vulnérabilités</b><p>Constats homogènes : cible, preuve technique, impact, gravité, référence ANSSI.</p></div>
+      </div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="col p3">
+      <div class="phead"><span>Phase 3 · Restitution & suivi</span><h3>Décision & pilotage</h3></div>
+      <div class="pbody">
+        <div class="doc-item"><b>Rapport final à double lecture</b><p>Synthèse exécutive (direction PME/collectivité) + dossier technique détaillé.</p></div>
+        <div class="doc-item"><b>Plan d'action priorisé</b><p>Recommandations reliées 1-à-1 aux constats (ID unique), échéances et responsables.</p></div>
+        <div class="doc-item"><b>Support de restitution</b><p>Présentation orale pédagogique adaptée aux décideurs non techniques.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="banner">Fil rouge qualité : <strong>ID unique par constat (VULN-01 → RISQUE-01 → RECO-01)</strong> garantissant une traçabilité totale</div>
+</body>
+</html>

@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MINI CAS 5 — Méthodologie d&#x27;Audit</title>
+  <link rel="stylesheet" href="../../assets/doc.css" />
+  <link rel="stylesheet" href="../../assets/doc-web.css" />
+</head>
+<body class="qcm-doc web-doc">
+<div class="doc-wrap">
+<p class="web-back"><a href="../../index.html" target="_top">← Retour à la bibliothèque</a></p>
+
+<section class="cover-page">
+  <div class="cover-page__top">
+    <img class="cover-page__logo" src="../../assets/images/logo-livecampus.png" alt="Livecampus" />
+    <p class="cover-page__school">Livecampus</p>
+    <h1 class="cover-page__title">Méthodologie d&#x27;Audit</h1>
+    <p class="cover-page__livrable">MINI CAS 5</p>
+  </div>
+
+  <div class="cover-page__details">
+    <div><span>École</span><strong>Livecampus</strong></div><div><span>Cours</span><strong>Méthodologie d&#x27;Audit</strong></div><div><span>Professeur</span><strong>À compléter</strong></div><div><span>Livrable</span><strong>MINI CAS 5</strong></div><div><span>Groupe</span><strong>G1</strong></div><div><span>Chapitres</span><strong>5</strong></div>
+  </div>
+
+  <div class="cover-page__members">
+    <p class="cover-page__members-label">Membres du groupe</p>
+    <div class="cover-page__gallery">
+      
+            <article class="cover-card">
+              <img src="../../assets/images/mael_badet.png" alt="BADET Maël" />
+              <p class="cover-card__name">BADET Maël</p>
+            </article>
+            
+            <article class="cover-card">
+              <img src="../../assets/images/tristan_leblond.png" alt="LEBLOND Tristan" />
+              <p class="cover-card__name">LEBLOND Tristan</p>
+            </article>
+            
+            <article class="cover-card">
+              <img src="../../assets/images/quentin_lourenco.png" alt="LOURENCO Quentin" />
+              <p class="cover-card__name">LOURENCO Quentin</p>
+            </article>
+            
+            <article class="cover-card">
+              <img src="../../assets/images/antoine_masia.png" alt="MASIA Antoine" />
+              <p class="cover-card__name">MASIA Antoine</p>
+            </article>
+            
+    </div>
+  </div>
+</section>
+
+
+<section class="sommaire-page">
+  <h2 class="sommaire__title">Sommaire</h2>
+  <ol class="sommaire__list">
+    
+            <li class="sommaire__item sommaire__row--h2">
+              <a class="sommaire__row" href="#enonce-du-mini-cas">
+                <span class="sommaire__label">ÉNONCÉ DU MINI-CAS</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#contexte">
+                <span class="sommaire__label">Contexte</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#taches-a-realiser">
+                <span class="sommaire__label">Tâches à réaliser</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#livrable-attendu">
+                <span class="sommaire__label">Livrable attendu</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h2">
+              <a class="sommaire__row" href="#synthese-executive">
+                <span class="sommaire__label">SYNTHÈSE EXÉCUTIVE</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h2">
+              <a class="sommaire__row" href="#reponses-aux-taches">
+                <span class="sommaire__label">RÉPONSES AUX TÂCHES</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#1-documents-a-preparer-avant-le-demarrage-d-un-audit-technique">
+                <span class="sommaire__label">1. Documents à préparer avant le démarrage d&#x27;un audit technique</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#2-structure-de-la-check-list-de-pre-audit">
+                <span class="sommaire__label">2. Structure de la check-list de pré-audit</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#3-elements-cles-d-un-rapport-de-vulnerabilite-standardise">
+                <span class="sommaire__label">3. Éléments clés d&#x27;un rapport de vulnérabilité standardisé</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#4-principes-de-redaction-du-rapport-final-d-audit">
+                <span class="sommaire__label">4. Principes de rédaction du rapport final d&#x27;audit</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#5-integration-de-la-documentation-anssi-et-des-outils-d-audit-nessus-burp-suite">
+                <span class="sommaire__label">5. Intégration de la documentation ANSSI et des outils d&#x27;audit (Nessus, Burp Suite)</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h2">
+              <a class="sommaire__row" href="#recommandations-priorisees">
+                <span class="sommaire__label">RECOMMANDATIONS PRIORISÉES</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#priorite-1-fondations-documentaires-0-a-30-jours">
+                <span class="sommaire__label">Priorité 1 — Fondations documentaires (0 à 30 jours)</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#priorite-2-outillage-anssi-et-controle-qualite-1-a-3-mois">
+                <span class="sommaire__label">Priorité 2 — Outillage, ANSSI et contrôle qualité (1 à 3 mois)</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#priorite-3-industrialisation-et-amelioration-continue-3-a-6-mois">
+                <span class="sommaire__label">Priorité 3 — Industrialisation et amélioration continue (3 à 6 mois)</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+            <li class="sommaire__item sommaire__row--h3">
+              <a class="sommaire__row" href="#synthese-de-conclusion">
+                <span class="sommaire__label">Synthèse de conclusion</span>
+                <span class="sommaire__dots" aria-hidden="true"></span>
+                <span class="sommaire__page">…</span>
+              </a>
+            </li>
+            
+  </ol>
+</section>
+
+<h2 id="enonce-du-mini-cas">Énoncé du mini-cas</h2>
+<h3 id="contexte">Contexte</h3>
+<p>Une entreprise de services informatiques réalise régulièrement des audits techniques de sécurité pour ses clients, principalement des PME et des collectivités.</p>
+<p>Bien que les audits soient techniquement maîtrisés, la direction constate une hétérogénéité des documents produits : formats variables, niveaux de détail inégaux, difficultés de compréhension pour les clients non techniques et manque de traçabilité entre constats, risques et recommandations.</p>
+<p>Afin de professionnaliser ses missions d&rsquo;audit et d&rsquo;améliorer la valeur perçue par ses clients, l&rsquo;entreprise souhaite structurer et standardiser l&rsquo;ensemble des documents et livrables produits lors d&rsquo;un audit technique de sécurité.</p>
+<p>Elle souhaite également s&rsquo;appuyer sur les bonnes pratiques de l&rsquo;ANSSI et intégrer l&rsquo;usage d&rsquo;outils d&rsquo;audit reconnus dans une démarche cohérente et maîtrisée.</p>
+<h3 id="taches-a-realiser">Tâches à réaliser</h3>
+<ol>
+<li><strong>Identifier les documents à préparer avant le démarrage d&rsquo;un audit technique de sécurité :</strong> préciser leur rôle respectif.</li>
+<li><strong>Proposer une structure de check-list de pré-audit :</strong> indiquer les éléments essentiels à vérifier avant l&rsquo;exécution de l&rsquo;audit.</li>
+<li><strong>Décrire les principaux éléments devant figurer dans un rapport de vulnérabilité :</strong> expliquer leur utilité pour les équipes techniques.</li>
+<li><strong>Présenter les principes de rédaction du rapport final d&rsquo;audit :</strong> préciser les attentes en termes de clarté, de structure et de hiérarchisation.</li>
+<li><strong>Expliquer comment intégrer la documentation ANSSI et les outils d&rsquo;audit (Nessus, Burp Suite) dans la production des livrables :</strong> montrer en quoi cette intégration renforce la crédibilité de l&rsquo;audit.</li>
+</ol>
+<h3 id="livrable-attendu">Livrable attendu</h3>
+<ul>
+<li>Une page de garde (école, cours, professeur, membres du groupe) et une page reprenant l&rsquo;énoncé du mini-cas.</li>
+<li>Une page de synthèse présentant l&rsquo;organisation des documents d&rsquo;audit.</li>
+<li>Le détail des modèles et structures proposés, illustré par des schémas.</li>
+<li>Des recommandations priorisées pour améliorer la qualité des livrables, avec pages numérotées.</li>
+</ul>
+<div class="question-break" aria-hidden="true"></div>
+
+<h2 id="synthese-executive">Synthèse exécutive</h2>
+<p>Pour remédier à l&rsquo;hétérogénéité actuelle des livrables et valoriser son expertise technique auprès des <strong>PME et collectivités</strong>, l&rsquo;entreprise de services informatiques doit doter ses équipes d&rsquo;une <strong>chaîne documentaire standardisée</strong> couvrant l&rsquo;ensemble du cycle de vie d&rsquo;un audit. Chaque document remplit un rôle précis et s&rsquo;articule autour d&rsquo;une <strong>traçabilité unique</strong> reliant chaque constat technique à son risque métier et à sa recommandation.</p>
+<table>
+<thead>
+<tr>
+<th>Phase de l&rsquo;audit</th>
+<th>Documents &amp; livrables standardisés</th>
+<th>Rôle principal</th>
+<th>Public cible</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Préparation</strong> <em>(avant démarrage)</em></td>
+<td>Fiche de préparation d&rsquo;audit · Convention/NDA · Check-list de pré-audit · Modèle de planification</td>
+<td>Cadrer la mission, sécuriser juridiquement les tests, vérifier les prérequis (<em>Go / No-Go</em>) et maîtriser les délais.</td>
+<td>Direction client, DSI, auditeurs</td>
+</tr>
+<tr>
+<td><strong>2. Exécution</strong> <em>(pendant les tests)</em></td>
+<td>Journal de suivi des tests · Exports qualifiés (Nessus, Burp Suite) · Fiches de vulnérabilités standardisées</td>
+<td>Assurer la traçabilité horodatée, éliminer les faux positifs et documenter chaque faille de façon homogène et reproductible.</td>
+<td>Équipes techniques client, auditeurs</td>
+</tr>
+<tr>
+<td><strong>3. Restitution</strong> <em>(clôture &amp; suivi)</em></td>
+<td>Guide de rédaction · Rapport final à double lecture · Plan d&rsquo;action priorisé · Support de restitution orale</td>
+<td>Distinguer constats, risques et recommandations ; rendre l&rsquo;audit lisible pour des élus ou dirigeants non techniques et directement actionnable pour l&rsquo;IT.</td>
+<td>Direction / élus PME-collectivités &amp; équipes IT</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Axe de professionnalisation</th>
+<th>Apport concret pour l&rsquo;entreprise et ses clients</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Identifiant unique de traçabilité</strong> (<code>VULN-XX → RISQUE-XX → RECO-XX</code>)</td>
+<td>Supprime toute rupture entre la détection technique, la cotation du risque et le plan de remédiation.</td>
+</tr>
+<tr>
+<td><strong>Ancrage ANSSI</strong> (guide d&rsquo;hygiène, administration sécurisée, architecture)</td>
+<td>Offre un cadre reconnu et objectif, particulièrement attendu par les collectivités et les PME.</td>
+</tr>
+<tr>
+<td><strong>Complémentarité Nessus + Burp Suite</strong></td>
+<td>Couvre à la fois l&rsquo;infrastructure (Nessus) et les applications web (Burp Suite) avec des preuves contextualisées par l&rsquo;auditeur.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Facteur clé de succès :</strong> les modèles seuls ne suffisent pas ; ils doivent être accompagnés d&rsquo;une <strong>revue qualité systématique par un pair</strong> avant envoi au client et d&rsquo;une <strong>bibliothèque centralisée de gabarits</strong> utilisée par tous les auditeurs.</p>
+</blockquote>
+<h2 id="reponses-aux-taches">Réponses aux tâches</h2>
+<h3 id="1-documents-a-preparer-avant-le-demarrage-d-un-audit-technique">1. Documents à préparer avant le démarrage d&rsquo;un audit technique</h3>
+<p>La professionnalisation d&rsquo;un audit commence bien avant le premier scan. Les documents de préparation constituent la <strong>colonne vertébrale contractuelle et opérationnelle</strong> de la mission : ils lèvent les ambiguïtés, protègent juridiquement l&rsquo;entreprise de services et alignent les attentes avec le client.</p>
+<p><img class="doc-schema" alt="Chaîne documentaire standardisée d'un audit technique" src="../../assets/images/schema-mini-cas-5-chaine-documentaire.png">
+<em>Schéma 1 — Organisation complète de la chaîne documentaire standardisée : préparation, exécution et restitution.</em></p>
+<div class="keep-together"><h4>Catalogue des documents préalables et rôle respectif</h4>
+<table>
+<thead>
+<tr>
+<th>Document à préparer</th>
+<th>Contenu essentiel</th>
+<th>Rôle spécifique avant démarrage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fiche de préparation d&rsquo;audit</strong> <em>(document de référence partagé)</em></td>
+<td>9 rubriques structurées : informations générales, contexte/motif, objectifs, périmètre inclus/exclu, méthodes et outils autorisés (Nessus, Burp Suite), contraintes/interdictions, planification prévisionnelle, modalités de communication, <strong>signatures de validation</strong>.</td>
+<td>Formalise l&rsquo;accord commun entre le prestataire et la PME/collectivité, évite tout malentendu sur la portée des tests et sécurise juridiquement la mission.</td>
+</tr>
+<tr>
+<td><strong>Convention d&rsquo;audit &amp; accord de confidentialité (NDA)</strong></td>
+<td>Autorisation formelle de test sur le périmètre nominatif, clauses de confidentialité, gestion et destruction des données collectées, responsabilités et assurance.</td>
+<td>Protège légalement les auditeurs (cadre pénal des accès aux systèmes) et rassure le client sur la protection de ses données sensibles.</td>
+</tr>
+<tr>
+<td><strong>Check-list de pré-audit</strong></td>
+<td>Liste de contrôle des prérequis techniques, documentaires, humains et horaires à valider avant le lancement.</td>
+<td>Joue le rôle de verrou <strong>Go / No-Go</strong> : empêche de démarrer une mission avec des accès manquants ou un périmètre flou, évitant blocages et retards.</td>
+</tr>
+<tr>
+<td><strong>Modèle de planification et d&rsquo;organisation</strong></td>
+<td>Découpage des phases (collecte, tests, analyse, restitution), jalons intermédiaires, répartition des responsabilités (RACI), créneaux autorisés et contraintes métiers.</td>
+<td>Sert d&rsquo;outil de pilotage partagé pour maîtriser les délais, coordonner les équipes internes du client et préserver la continuité de service.</td>
+</tr>
+<tr>
+<td><strong>Dossier d&rsquo;entrée client</strong> <em>(demande de prérequis)</em></td>
+<td>Demande structurée des schémas réseau, inventaires d&rsquo;IP/URL, comptes de test dédiés et contacts d&rsquo;urgence.</td>
+<td>Standardise la collecte initiale et réduit le temps perdu en allers-retours par e-mail avec les PME ou collectivités.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</div><div class="question-break" aria-hidden="true"></div><h3 id="2-structure-de-la-check-list-de-pre-audit">2. Structure de la check-list de pré-audit</h3>
+<p>La check-list de pré-audit est remplie conjointement par le chef de mission et le référent client quelques jours avant le démarrage effectif. Elle garantit que <strong>toutes les conditions de réussite et de sécurité opérationnelle</strong> sont réunies.</p>
+<p><img class="doc-schema" alt="Structure de la check-list de pré-audit" src="../../assets/images/schema-mini-cas-5-checklist-preaudit.png">
+<em>Schéma 2 — Check-list de pré-audit en cinq blocs de contrôle aboutissant à une décision formelle Go / No-Go.</em></p>
+<div class="keep-together"><h4>Modèle de check-list de pré-audit opérationnelle</h4>
+<table>
+<thead>
+<tr>
+<th>Bloc de contrôle</th>
+<th>Points essentiels à vérifier avant exécution</th>
+<th>Criticité (Go/No-Go)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Cadre juridique &amp; périmètre</strong></td>
+<td>Fiche de préparation signée ; liste exacte des IP, domaines, applications inclus et exclus ; accord écrit de l&rsquo;hébergeur/prestataire tiers si ressources hébergées ; NDA signé.</td>
+<td><strong>Bloquant</strong></td>
+</tr>
+<tr>
+<td><strong>2. Accès &amp; prérequis techniques</strong></td>
+<td>Comptes de test créés pour chaque profil (boîte grise/blanche) ; accès VPN ou mise en liste blanche des IP sources des auditeurs ; environnement cible opérationnel (préproduction ou production) ; sauvegardes récentes vérifiées.</td>
+<td><strong>Bloquant</strong></td>
+</tr>
+<tr>
+<td><strong>3. Documentation technique d&rsquo;entrée</strong></td>
+<td>Schéma d&rsquo;architecture réseau et applicative disponible ; inventaire des actifs et versions principales ; matrice des flux et identification des systèmes fragiles.</td>
+<td><strong>Structurant</strong></td>
+</tr>
+<tr>
+<td><strong>4. Disponibilité &amp; gouvernance</strong></td>
+<td>Point focal client et référent technique identifiés ; disponibilité confirmée des équipes durant l&rsquo;audit ; contacts d&rsquo;urgence et procédure d&rsquo;arrêt immédiat des tests validés ; dates de suivi et restitution fixées.</td>
+<td><strong>Structurant</strong></td>
+</tr>
+<tr>
+<td><strong>5. Plages horaires &amp; règles d&rsquo;engagement</strong></td>
+<td>Plages horaires autorisées pour les scans et tests intrusifs validées ; interdictions rappelées (pas de DoS, pas d&rsquo;exploitation destructive) ; équipe de supervision / SOC informée si requis.</td>
+<td><strong>Bloquant</strong></td>
+</tr>
+</tbody>
+</table>
+<p>L&rsquo;usage systématique de cette grille transforme le démarrage d&rsquo;audit en un processus maîtrisé : <strong>aucun test technique n&rsquo;est lancé tant qu&rsquo;un point bloquant reste ouvert</strong>.</p>
+<hr>
+</div><div class="question-break" aria-hidden="true"></div><h3 id="3-elements-cles-d-un-rapport-de-vulnerabilite-standardise">3. Éléments clés d&rsquo;un rapport de vulnérabilité standardisé</h3>
+<p>Pour corriger l&rsquo;inégalité de détail constatée entre auditeurs, chaque faille identifiée doit être formalisée via un <strong>modèle unique de fiche de vulnérabilité</strong>. Ce format homogène garantit que chaque constat est complet, factuel et directement exploitable par les équipes techniques du client.</p>
+<p><img class="doc-schema" alt="Modèle standardisé de fiche de vulnérabilité" src="../../assets/images/schema-mini-cas-5-fiche-vulnerabilite.png">
+<em>Schéma 3 — Anatomie d&rsquo;une fiche de vulnérabilité standardisée assurant reproductibilité et traçabilité complète.</em></p>
+<div class="keep-together"><h4>Structure type et utilité pour les équipes techniques</h4>
+<table>
+<thead>
+<tr>
+<th>Élément obligatoire</th>
+<th>Contenu formalisé</th>
+<th>Utilité directe pour les équipes techniques</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Identifiant unique &amp; titre explicite</strong></td>
+<td>Code traçable (ex. <code>VULN-01</code>) + intitulé clair résumant la nature de la faille.</td>
+<td>Permet le suivi dans un outil de tickets, le croisement exact avec le plan d&rsquo;action (<code>RECO-01</code>) et le suivi en contre-audit.</td>
+</tr>
+<tr>
+<td><strong>Description claire de la vulnérabilité</strong></td>
+<td>Explication technique précise du mécanisme défaillant et de sa cause profonde (configuration, obsolescence, contrôle d&rsquo;accès, code).</td>
+<td>Permet aux administrateurs et développeurs de comprendre <em>pourquoi</em> la faille existe et d&rsquo;éviter un correctif superficiel.</td>
+</tr>
+<tr>
+<td><strong>Systèmes ou composants concernés</strong></td>
+<td>Localisation exacte dans le périmètre : serveur, adresse IP, port, URL, version logicielle ou module applicatif.</td>
+<td>Élimine toute perte de temps en recherche : l&rsquo;équipe sait immédiatement sur quel équipement ou ligne de code intervenir.</td>
+</tr>
+<tr>
+<td><strong>Preuves techniques associées</strong></td>
+<td>Captures annotées, requêtes/réponses HTTP (Burp Suite), extraits de configuration ou résultats qualifiés (Nessus), horodatés.</td>
+<td>Assure la <strong>reproductibilité</strong> : l&rsquo;équipe IT peut rejouer la faille avant correction, puis vérifier que le correctif l&rsquo;a bien supprimée.</td>
+</tr>
+<tr>
+<td><strong>Impact potentiel &amp; scénario d&rsquo;attaque</strong></td>
+<td>Conséquences concrètes sur la confidentialité, l&rsquo;intégrité et la disponibilité (DIC) et conditions d&rsquo;exploitation observées.</td>
+<td>Aide l&rsquo;équipe technique à mesurer la dangerosité réelle et à justifier l&rsquo;urgence d&rsquo;une mise en production auprès des métiers.</td>
+</tr>
+<tr>
+<td><strong>Niveau de gravité / risque</strong></td>
+<td>Cotation homogène (Critique, Élevé, Modéré, Faible) basée sur l&rsquo;impact et la facilité d&rsquo;exploitation + référence ANSSI / CVE / OWASP.</td>
+<td>Permet d&rsquo;ordonnancer les corrections dans le plan de charge en traitant d&rsquo;abord les urgences réelles.</td>
+</tr>
+<tr>
+<td><strong>Mesure corrective &amp; critère de clôture</strong></td>
+<td>Action technique concrète, mesure palliative temporaire si nécessaire et test de validation final.</td>
+<td>Donne une feuille de route prête à appliquer et un critère objectif pour clôturer la vulnérabilité.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</div><div class="question-break" aria-hidden="true"></div><h3 id="4-principes-de-redaction-du-rapport-final-d-audit">4. Principes de rédaction du rapport final d&rsquo;audit</h3>
+<p>Les clients de l&rsquo;entreprise étant majoritairement des <strong>PME et des collectivités</strong>, les décideurs (dirigeants, DGS, élus) ne disposent pas toujours d&rsquo;une culture technique approfondie. Un rapport final ne doit donc pas être un simple catalogue technique : il doit être conçu selon un <strong>guide de rédaction interne</strong> pour devenir un véritable <strong>outil de décision et de pilotage</strong>.</p>
+<p><img class="doc-schema" alt="Principes et structure du rapport final d'audit" src="../../assets/images/schema-mini-cas-5-rapport-final.png">
+<em>Schéma 4 — Les quatre principes de rédaction et l&rsquo;architecture en double lecture du rapport final d&rsquo;audit.</em></p>
+<div class="keep-together"><h4>Attentes clés en termes de clarté, structure et hiérarchisation</h4>
+<ol>
+<li><strong>Clarté et lisibilité adaptées à des publics variés :</strong>
+   - Rédiger une <strong>synthèse managériale</strong> (2 à 4 pages) exempte de jargon technique, traduisant les failles en enjeux compréhensibles pour une PME ou une collectivité (arrêt de service public ou d&rsquo;activité, fuite de données administrés/clients, responsabilité RGPD).
+   - Inclure des <strong>visuels synthétiques</strong> (graphique de répartition par gravité, matrice des risques, cartographie simplifiée) et un glossaire court pour les termes incontournables.
+   - Réserver les détails techniques, preuves brutes et commandes de correction au <strong>dossier technique</strong> destiné aux administrateurs ou infogérants.</li>
+<li><strong>Structure claire, cohérente et distinction explicite :</strong>
+   - Appliquer le <strong>même plan type</strong> pour toutes les missions : (1) contexte, périmètre et méthodologie, (2) synthèse exécutive et maturité globale, (3) cartographie et vue d&rsquo;ensemble des constats, (4) catalogue des fiches de vulnérabilités, (5) plan d&rsquo;action priorisé et annexes.
+   - <strong>Séparer nettement trois niveaux</strong> qui sont souvent confondus : le <strong>constat</strong> (fait technique observé et prouvé), le <strong>risque</strong> (conséquence métier/DIC si la faille est exploitée) et la <strong>recommandation</strong> (action corrective à mener).
+   - Insérer une <strong>matrice de traçabilité</strong> reliant chaque <code>VULN-XX</code> à son <code>RISQUE-XX</code> et à sa <code>RECO-XX</code> afin d&rsquo;assurer un suivi sans faille.</li>
+<li><strong>Hiérarchisation explicite des enjeux :</strong>
+   - Classer systématiquement les constats et les recommandations par <strong>niveau de gravité</strong> et par <strong>horizon de mise en œuvre</strong> (actions immédiates <em>quick wins</em>, court terme, moyen terme).
+   - Mettre également en avant les <strong>points forts observés</strong> pour valoriser le travail des équipes du client et favoriser une réception constructive de l&rsquo;audit.</li>
+</ol>
+<hr>
+</div><div class="question-break" aria-hidden="true"></div><h3 id="5-integration-de-la-documentation-anssi-et-des-outils-d-audit-nessus-burp-suite">5. Intégration de la documentation ANSSI et des outils d&rsquo;audit (Nessus, Burp Suite)</h3>
+<p>Pour passer d&rsquo;une approche artisanale à une démarche industrialisée et crédible, l&rsquo;entreprise doit articuler <strong>deux leviers complémentaires</strong> dans la production de ses livrables : des <strong>outils techniques reconnus</strong> pour la collecte de preuves, et la <strong>documentation de l&rsquo;ANSSI</strong> pour le cadrage et l&rsquo;interprétation.</p>
+<p><img class="doc-schema" alt="Intégration des outils et de la documentation ANSSI" src="../../assets/images/schema-mini-cas-5-anssi-outils.png">
+<em>Schéma 5 — Articulation entre Nessus (infrastructure), Burp Suite (web), validation humaine et référentiels ANSSI.</em></p>
+<div class="keep-together"><h4>Rôle complémentaire de Nessus et Burp Suite dans les livrables</h4>
+<table>
+<thead>
+<tr>
+<th>Outil</th>
+<th>Périmètre couvert</th>
+<th>Apport concret dans la production des livrables</th>
+<th>Précaution d&rsquo;intégration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nessus</strong></td>
+<td>Systèmes, réseaux, équipements et infrastructures.</td>
+<td>Offre une <strong>vision globale et automatisée</strong> : recense les vulnérabilités connues (CVE), versions obsolètes, configurations faibles et produit des rapports techniques structurés qui alimentent l&rsquo;inventaire et les fiches d&rsquo;infrastructure.</td>
+<td><strong>Ne jamais livrer un export brut :</strong> filtrer les faux positifs, regrouper les constats redondants et contextualiser selon l&rsquo;exposition réelle.</td>
+</tr>
+<tr>
+<td><strong>Burp Suite</strong></td>
+<td>Applications web, portails usagers/clients et API.</td>
+<td>Permet une <strong>analyse approfondie et ciblée</strong> des échanges HTTP/HTTPS : révèle les injections, failles d&rsquo;authentification, défauts de gestion de session et erreurs de logique métier invisibles aux scanners génériques ; fournit des <strong>preuves exactes et reproductibles</strong>.</td>
+<td>Respecter strictement le périmètre et les comptes autorisés ; anonymiser les données sensibles éventuellement visibles dans les captures.</td>
+</tr>
+</tbody>
+</table>
+</div><div class="keep-together"><h4>Intégration de la documentation ANSSI et renforcement de la crédibilité</h4>
+<p>La documentation de l&rsquo;ANSSI (guide d&rsquo;hygiène informatique, guides d&rsquo;administration sécurisée, recommandations sur la gestion des accès et les architectures) s&rsquo;intègre directement dans les modèles de l&rsquo;entreprise :</p>
+<ul>
+<li><strong>Harmonisation des constats :</strong> chaque fiche de vulnérabilité et chaque rubrique du rapport s&rsquo;appuie sur la terminologie et les domaines de contrôle de l&rsquo;ANSSI.</li>
+<li><strong>Justification objective des recommandations :</strong> les actions proposées ne reposent plus sur l&rsquo;avis isolé d&rsquo;un auditeur, mais sur des <strong>références nationales reconnues</strong> — un argument particulièrement décisif pour convaincre les directions de PME et les élus de collectivités.</li>
+<li><strong>Renforcement de la crédibilité et de la valeur perçue :</strong> combiner la couverture rigoureuse de <strong>Nessus</strong> (infrastructure), la finesse applicative de <strong>Burp Suite</strong> (web), la <strong>validation experte de l&rsquo;auditeur</strong> et l&rsquo;<strong>ancrage ANSSI</strong> démontre au client que la mission repose sur une méthode professionnelle, reproductible et conforme à l&rsquo;état de l&rsquo;art.</li>
+</ul>
+<div class="question-break" aria-hidden="true"></div>
+
+</div><h2 id="recommandations-priorisees">Recommandations priorisées</h2>
+<p>Pour déployer efficacement cette standardisation au sein de l&rsquo;entreprise de services informatiques sans perturber les missions en cours, le chantier est structuré en trois niveaux de priorité.</p>
+<div class="keep-together"><h3 id="priorite-1-fondations-documentaires-0-a-30-jours">Priorité 1 — Fondations documentaires (0 à 30 jours)</h3>
+<table>
+<thead>
+<tr>
+<th>Action recommandée</th>
+<th>Responsable</th>
+<th>Bénéfice attendu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Créer un kit unique de modèles officiels</strong> (fiche de préparation, check-list de pré-audit, fiche de vulnérabilité, trame de rapport final à double lecture) stocké dans un référentiel centralisé.</td>
+<td>Direction technique / Référent audit</td>
+<td>Supprime immédiatement l&rsquo;hétérogénéité de format et de niveau de détail entre auditeurs.</td>
+</tr>
+<tr>
+<td><strong>Instaurer un système d&rsquo;identifiants uniques</strong> (<code>VULN-XX → RISQUE-XX → RECO-XX</code>) et une table de traçabilité obligatoire dans chaque rapport.</td>
+<td>Référent audit</td>
+<td>Résout définitivement le manque de traçabilité entre constats, risques et recommandations.</td>
+</tr>
+<tr>
+<td><strong>Rendre obligatoire la check-list de pré-audit (Go / No-Go)</strong> et la fiche de préparation signée avant tout démarrage technique.</td>
+<td>Chefs de mission</td>
+<td>Sécurise juridiquement les missions et réduit les blocages opérationnels chez les clients.</td>
+</tr>
+</tbody>
+</table>
+</div><div class="keep-together"><h3 id="priorite-2-outillage-anssi-et-controle-qualite-1-a-3-mois">Priorité 2 — Outillage, ANSSI et contrôle qualité (1 à 3 mois)</h3>
+<table>
+<thead>
+<tr>
+<th>Action recommandée</th>
+<th>Responsable</th>
+<th>Bénéfice attendu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Intégrer un catalogue interne de constats types reliés aux guides ANSSI</strong> (hygiène informatique, administration sécurisée, architecture) dans le modèle de fiche de vulnérabilité.</td>
+<td>Équipe d&rsquo;audit</td>
+<td>Accélère la rédaction tout en garantissant l&rsquo;objectivité et l&rsquo;alignement ANSSI de chaque recommandation.</td>
+</tr>
+<tr>
+<td><strong>Formaliser la procédure d&rsquo;exploitation des outils (Nessus et Burp Suite)</strong> : interdiction des exports bruts non qualifiés, règles d&rsquo;anonymisation des preuves et structuration des captures.</td>
+<td>Lead technique audit</td>
+<td>Renforce la fiabilité des preuves techniques et la lisibilité des livrables.</td>
+</tr>
+<tr>
+<td><strong>Mettre en place une relecture qualité systématique par un pair</strong> avant envoi au client (vérification de la clarté de la synthèse managériale, de la hiérarchisation et de la traçabilité).</td>
+<td>Direction technique</td>
+<td>Garantit un niveau de qualité homogène, en particulier pour les décideurs non techniques.</td>
+</tr>
+</tbody>
+</table>
+</div><div class="keep-together"><h3 id="priorite-3-industrialisation-et-amelioration-continue-3-a-6-mois">Priorité 3 — Industrialisation et amélioration continue (3 à 6 mois)</h3>
+<table>
+<thead>
+<tr>
+<th>Action recommandée</th>
+<th>Responsable</th>
+<th>Bénéfice attendu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Former l&rsquo;ensemble des auditeurs au guide de rédaction</strong> et à la restitution orale pédagogique auprès des PME et collectivités.</td>
+<td>Direction / Management</td>
+<td>Assure l&rsquo;adoption durable des standards et améliore la valeur perçue lors des soutenances clients.</td>
+</tr>
+<tr>
+<td><strong>Recueillir systématiquement le retour client</strong> (compréhension du rapport, facilité de mise en œuvre du plan d&rsquo;action) pour faire évoluer les modèles semestriellement.</td>
+<td>Direction commerciale &amp; technique</td>
+<td>Inscrit la qualité des livrables dans une boucle d&rsquo;amélioration continue et fidélise les clients.</td>
+</tr>
+</tbody>
+</table>
+</div><h3 id="synthese-de-conclusion">Synthèse de conclusion</h3>
+<p>La maîtrise technique d&rsquo;un audit ne produit sa pleine valeur que si ses <strong>documents et livrables</strong> sont à la hauteur de l&rsquo;expertise déployée sur le terrain. En standardisant toute la chaîne documentaire — de la <strong>fiche de préparation</strong> et de la <strong>check-list de pré-audit</strong> jusqu&rsquo;au <strong>rapport final à double lecture</strong> —, en assurant une <strong>traçabilité rigoureuse</strong> entre constats, risques et recommandations, et en articulant <strong>Nessus, Burp Suite et les bonnes pratiques de l&rsquo;ANSSI</strong>, l&rsquo;entreprise professionnalise durablement ses prestations et offre aux PME et collectivités un véritable outil de pilotage de leur cybersécurité.</p>
+<footer class="doc-footer">
+  <span>Livecampus — Méthodologie d&#x27;Audit</span>
+  <span>Groupe G1 — MINI CAS 5</span>
+</footer>
+</div>
+</body>
+</html>
